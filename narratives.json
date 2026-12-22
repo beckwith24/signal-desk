@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-21 20:26 UTC",
+ "generated": "2026-12-22 18:15 UTC",
  "notes": {
   "NVDA": {
    "text": [
     "Business: latest quarter sales +103%, earnings +108% vs a year ago; operating margin 66%.",
-    "Stock: -3% this month, -19% over a year, 42% below its 52-week high; behind the S&P 500 by 33 points over 3 months.",
+    "Stock: +7% this month, -25% over a year, 45% below its 52-week high; behind the S&P 500 by 35 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +64% away (58 analysts, 'buy')",
+   "extra": "analysts' average target +72% away (58 analysts, 'buy')",
    "news": [
     {
-     "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-     "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html",
+     "title": "Jensen Huang ends Nvidia holiday email with 3 blunt words",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-ends-nvidia-holiday-180700472.html",
+     "source": "TheStreet",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
+     "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html",
      "source": "Yahoo Finance",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "VOO Lost 93% Measured In Nvidia Over Ten Years",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/voo-lost-93-measured-nvidia-200006385.html",
-     "source": "Trefis",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Nvidia's $422,000 Tax Bill On A $2.4 Million Sale",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-422-000-tax-bill-194004425.html",
-     "source": "Trefis",
-     "date": "2026-12-21"
+     "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html",
+     "source": "Investing.com",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -33,38 +33,38 @@
     "eps_growth": 107.7,
     "gross_margin": 0.75,
     "op_margin": 0.66,
-    "m1": -3.1,
-    "m3": -38.19,
-    "y1": -18.58,
-    "from_high": -41.88,
-    "vs_bench_3m": -33.03
+    "m1": 7.42,
+    "m3": -40.2,
+    "y1": -25.32,
+    "from_high": -44.59,
+    "vs_bench_3m": -35.12
    }
   },
   "AMD": {
    "text": [
     "Business: latest quarter sales +45%, earnings +94% vs a year ago; operating margin 18%.",
-    "Stock: +2% this month, +149% over a year, 24% below its 52-week high; behind the S&P 500 by 15 points over 3 months.",
+    "Stock: +10% this month, +119% over a year, 29% below its 52-week high; behind the S&P 500 by 19 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +29% away (49 analysts, 'strong_buy')",
+   "extra": "analysts' average target +38% away (49 analysts, 'strong_buy')",
    "news": [
     {
-     "title": "AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-falls-2-4-192539599.html",
+     "title": "AMD Sinks 8% as Chip Export Bill Clears House 331-0: \u201cMost Sweeping Export Control Legislation in History\u201d",
+     "url": "https://www.tikr.com/blog/amd-sinks-8-as-chip-export-bill-clears-house-331-0-most-sweeping-export-control-legislation-in-history?ref=yahoofinance&tlnk=yf-261222-34v5qgcp",
+     "source": "TIKR",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Nvidia and AMD Slide as Congress Tightens AI Chip Export Rules",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-slide-congress-tightens-174533321.html",
      "source": "GuruFocus.com",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "Cathie Wood\u2019s ARK Boosted Its AMD Stake by 14% in Two Weeks. The Chip Stock Just Fell 3% Today After an 18% Weekly Surge",
-     "url": "https://247wallst.com/investing/2026/12/21/cathie-woods-ark-boosted-its-amd-stake-by-14-in-two-weeks-the-chip-stock-just-fell-3-today-after-an-18-weekly-surge/",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/amds-rising-embedded-sales-strong-131300841.html",
-     "source": "Zacks",
-     "date": "2026-12-21"
+     "title": "Nvidia\u2019s Software Moat in Trouble? OpenAI Helped AMD Beat Blackwell on Cost, SemiAnalysis Finds",
+     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64382467/openai-amd-nvidia-software-moat?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+     "source": "Benzinga Prediction Markets",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -72,38 +72,38 @@
     "eps_growth": 93.8,
     "gross_margin": 0.56,
     "op_margin": 0.18,
-    "m1": 2.21,
-    "m3": -19.84,
-    "y1": 148.68,
-    "from_high": -24.07,
-    "vs_bench_3m": -14.68
+    "m1": 10.12,
+    "m3": -23.96,
+    "y1": 118.97,
+    "from_high": -29.03,
+    "vs_bench_3m": -18.87
    }
   },
   "AVGO": {
    "text": [
     "Business: latest quarter sales +97%, earnings +84% vs a year ago; operating margin 52%.",
-    "Stock: +14% this month, +21% over a year, 20% below its 52-week high; ahead of the S&P 500 by 13 points over 3 months.",
+    "Stock: +27% this month, +14% over a year, 22% below its 52-week high; ahead of the S&P 500 by 14 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "Next earnings: Mar 3; analysts' average target +27% away (47 analysts, 'strong_buy')",
+   "extra": "Next earnings: Mar 3; analysts' average target +30% away (47 analysts, 'strong_buy')",
    "news": [
     {
-     "title": "Broadcom (AVGO) Is Growing Faster than Ever, and I Think the Stock Has Room to Run",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-growing-faster-ever-195700430.html",
-     "source": "TipRanks",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027?",
-     "url": "https://www.fool.com/investing/2026/12/21/nvidia-vs-broadcom-which-is-the-better-ai-chip-stock-for-2027/",
+     "title": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom)",
+     "url": "https://www.fool.com/investing/2026/12/22/this-ai-stock-will-beat-nvidia-in-2027-hint-it-s-not-alphabet-or-broadcom/",
      "source": "Motley Fool",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "Broadcom (AVGO) Owners Voted Against Pay. What Happened Next?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-owners-voted-against-171558381.html",
-     "source": "Insider Monkey",
-     "date": "2026-12-21"
+     "title": "\u2018The Next Big Wave of AI Chips,\u2019 Says Morningstar\u2019s Dave Sekera About Broadcom. The Stock Just Fell 4% as China Chip Curbs Hit Semiconductors",
+     "url": "https://247wallst.com/investing/2026/12/22/the-next-big-wave-of-ai-chips-says-morningstars-dave-sekera-about-broadcom-the-stock-just-fell-4-as-china-chip-curbs-hit-semiconductors/",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Is Broadcom Stock's Winning Streak Skill Or Luck?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-winning-streak-skill-153649170.html",
+     "source": "Trefis",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -111,38 +111,38 @@
     "eps_growth": 84.5,
     "gross_margin": 0.74,
     "op_margin": 0.52,
-    "m1": 13.9,
-    "m3": 8.31,
-    "y1": 20.58,
-    "from_high": -19.96,
-    "vs_bench_3m": 13.47
+    "m1": 26.99,
+    "m3": 8.9,
+    "y1": 14.42,
+    "from_high": -21.64,
+    "vs_bench_3m": 13.99
    }
   },
   "PLTR": {
    "text": [
     "Business: latest quarter sales +96%, earnings +144% vs a year ago; operating margin 46%.",
-    "Stock: +36% this month, +12% over a year, 2% below its 52-week high; ahead of the S&P 500 by 18 points over 3 months.",
+    "Stock: +43% this month, +6% over a year, 4% below its 52-week high; ahead of the S&P 500 by 12 points over 3 months.",
     "Strong results and a price near its high: business and stock are moving together."
    ],
-   "extra": "analysts' average target +7% away (32 analysts, 'buy')",
+   "extra": "analysts' average target +10% away (33 analysts, 'buy')",
    "news": [
     {
-     "title": "Palantir vs. Snowflake: The Rare Phenomenon That Revenue Trends Reveal to Investors About These AI Data Companies",
-     "url": "https://www.fool.com/coverage/charts/2026/12/21/palantir-vs-snowflake-the-rare-phenomenon-that-revenue-trends-reveal-to-investors-about-these-ai-data-companies/",
-     "source": "Motley Fool",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Alex Karp Bets on Shorter Contracts as Palantir Stock Tops $500 Billion",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/alex-karp-bets-shorter-contracts-192602583.html",
-     "source": "GuruFocus.com",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Was There Any Sign Palantir Stock Would Run?",
-     "url": "https://www.trefis.com/stock/pltr/articles/636895/was-there-any-sign-palantir-stock-would-run-2/2026-12-21",
+     "title": "What Just Happened To PLTR Stock?",
+     "url": "https://www.trefis.com/stock/pltr/articles/637499/what-just-happened-to-pltr-stock/2026-12-22",
      "source": "Trefis",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Michael Burry: \u201cThe AI Bubble Has Popped.\u201d He\u2019s Shorting Palantir Again and Circling Anthropic",
+     "url": "https://www.tikr.com/blog/michael-burry-the-ai-bubble-has-popped-hes-shorting-palantir-again-and-circling-anthropic?ref=yahoofinance&tlnk=yf-261222-99vgc3hf",
+     "source": "TIKR",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Palantir Is Playing a Bigger Game as Wall Street Watches Closely",
+     "url": "https://247wallst.com/investing/2026/12/22/palantir-is-playing-a-bigger-game-as-wall-street-watches-closely/",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -150,38 +150,38 @@
     "eps_growth": 144.4,
     "gross_margin": 0.85,
     "op_margin": 0.46,
-    "m1": 35.85,
-    "m3": 12.86,
-    "y1": 12.43,
-    "from_high": -1.96,
-    "vs_bench_3m": 18.02
+    "m1": 42.85,
+    "m3": 6.87,
+    "y1": 5.99,
+    "from_high": -3.74,
+    "vs_bench_3m": 11.96
    }
   },
   "TSLA": {
    "text": [
     "Business: latest quarter sales -0%, earnings -44% vs a year ago; operating margin 3%.",
-    "Stock: +5% this month, -18% over a year, 21% below its 52-week high; ahead of the S&P 500 by 9 points over 3 months.",
+    "Stock: +13% this month, -19% over a year, 22% below its 52-week high; ahead of the S&P 500 by 8 points over 3 months.",
     "Results and price are both weakening: the drop lines up with slowing business."
    ],
-   "extra": "analysts' average target +3% away (43 analysts, 'buy')",
+   "extra": "analysts' average target +4% away (43 analysts, 'buy')",
    "news": [
     {
-     "title": "Tesla (TSLA) Is Under Texas Safety Review After Cybercab Crash",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-under-texas-safety-200548402.html",
-     "source": "Simply Wall St.",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Tesla Investor Ross Gerber Upgrades FSD Verdict: \u2018Pretty Good\u2019 Becomes \u2018Very Good\u2019",
-     "url": "https://stocktwits.com/news-articles/markets/equity/tesla-investor-ross-gerber-upgrades-fsd-verdict-pretty-good-becomes-very-good/cNdQK2pRaEi",
-     "source": "Stocktwits",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Tesla Stock Is Back Near $400. Can Its Self-Driving Push Keep the Rally Alive?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-back-near-400-183220274.html",
+     "title": "Morgan Stanley Sees a 2027 Twist for SpaceX and Tesla Stocks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-2027-twist-171050744.html",
      "source": "GuruFocus.com",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Robotaxi Market Forecast to Grow from $0.7 Billion (2025) to $40 Billion by 2030, Profiling Tesla, Waymo, Baidu & 2 Other Key Players",
+     "url": "https://finance.yahoo.com/technology/articles/robotaxi-market-forecast-grow-0-162200860.html",
+     "source": "GlobeNewswire",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Tesla\u2019s EU Registrations Soar 141% In November, But Piper Sandler Cuts Q4 Delivery Forecast On China Weakness",
+     "url": "https://stocktwits.com/news-articles/markets/equity/tesla-eu-registrations-soar-in-november-but-piper-sandler-cuts-q4-delivery-forecast-on-china-weakness/cNdhjMWRaIb",
+     "source": "Stocktwits",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -189,38 +189,38 @@
     "eps_growth": -43.6,
     "gross_margin": 0.19,
     "op_margin": 0.03,
-    "m1": 5.3,
-    "m3": 4.05,
-    "y1": -18.44,
-    "from_high": -20.96,
-    "vs_bench_3m": 9.22
+    "m1": 12.77,
+    "m3": 2.59,
+    "y1": -18.96,
+    "from_high": -21.82,
+    "vs_bench_3m": 7.68
    }
   },
   "MRVL": {
    "text": [
     "Business: latest quarter sales +52%, earnings -66% vs a year ago; operating margin 18%.",
-    "Stock: +24% this month, +104% over a year, 48% below its 52-week high; behind the S&P 500 by 29 points over 3 months.",
+    "Stock: +30% this month, +89% over a year, 52% below its 52-week high; behind the S&P 500 by 34 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +48% away (38 analysts, 'strong_buy')",
+   "extra": "analysts' average target +60% away (38 analysts, 'strong_buy')",
    "news": [
     {
-     "title": "Is Marvell Stock Priced Right Against Its Chip Peers?",
-     "url": "https://www.trefis.com/stock/mrvl/articles/637040/is-marvell-stock-priced-right-against-its-chip-peers/2026-12-21",
-     "source": "Trefis",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "5 Big Funds Bought Marvell Last Quarter. It\u2019s Down 44% Since. Time to Buy?",
-     "url": "https://www.tikr.com/blog/5-big-funds-bought-marvell-last-quarter-its-down-44-since-time-to-buy?ref=yahoofinance&tlnk=yf-261221-5hhvf9wp",
+     "title": "Credo Is Down 29.6% in 2026 While Marvell Nearly Doubled. Is It Time to Sell, or Load Up?",
+     "url": "https://www.tikr.com/blog/credo-is-down-29-6-in-2026-while-marvell-nearly-doubled-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261222-2m6xr5x3",
      "source": "TIKR",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "Marvell Technology: MRVL stock near and medium-term technical setup",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-technology-mrvl-stock-near-140314904.html",
-     "source": "Investing.com",
-     "date": "2026-12-21"
+     "title": "Will MRVL's Expanding Custom Silicon Portfolio Fuel Its AI Growth?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/mrvls-expanding-custom-silicon-portfolio-154700083.html",
+     "source": "Zacks",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "MRVL Stock In Focus: Marvell Wins NIST Certification For Post-Quantum Security As US Pushes Faster Cyber Upgrade",
+     "url": "https://stocktwits.com/news-articles/markets/equity/mrvl-stock-in-focus-marvell-wins-nist-certification-for-post-quantum-security-as-us-pushes-faster-cyber-upgrade/cNdhkhXRaIc",
+     "source": "Stocktwits",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -228,38 +228,38 @@
     "eps_growth": -65.9,
     "gross_margin": 0.53,
     "op_margin": 0.18,
-    "m1": 24.35,
-    "m3": -34.36,
-    "y1": 104.19,
-    "from_high": -47.78,
-    "vs_bench_3m": -29.19
+    "m1": 29.9,
+    "m3": -39.11,
+    "y1": 89.21,
+    "from_high": -51.83,
+    "vs_bench_3m": -34.02
    }
   },
   "MU": {
    "text": [
     "Business: latest quarter sales +366%, earnings +795% vs a year ago; operating margin 80%.",
-    "Stock: +15% this month, +219% over a year, 37% below its 52-week high; behind the S&P 500 by 23 points over 3 months.",
+    "Stock: +29% this month, +188% over a year, 39% below its 52-week high; behind the S&P 500 by 23 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +64% away (45 analysts, 'strong_buy')",
+   "extra": "analysts' average target +70% away (45 analysts, 'strong_buy')",
    "news": [
     {
-     "title": "No \u201cSupply Agreements With Customers in China,\u201d Says Micron\u2019s CEO. China\u2019s Order Cuts Can\u2019t Touch Its Backlog",
-     "url": "https://www.tikr.com/blog/no-supply-agreements-with-customers-in-china-says-microns-ceo-chinas-order-cuts-cant-touch-its-backlog?ref=yahoofinance&tlnk=yf-261221-8979g4gv",
-     "source": "TIKR",
-     "date": "2026-12-21"
+     "title": "5-star analyst\u2019s Micron stock cut hides a major 2027 signal",
+     "url": "https://www.thestreet.com/investing/stocks/5-star-analyst-micron-stock-cut-hides-2027-signal",
+     "source": "TheStreet",
+     "date": "2026-12-22"
     },
     {
-     "title": "Freedom Broker Cuts Micron Stock Target to $1,250 After a Record $63.6 Billion Quarter",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/freedom-broker-cuts-micron-stock-192608585.html",
-     "source": "GuruFocus.com",
-     "date": "2026-12-21"
+     "title": "Extra HBM Requests Come \u201cWith Even Higher Prices\u201d Than 2027 Contracts, Says Micron\u2019s CEO. That\u2019s Upside the Selloff Ignores",
+     "url": "https://www.tikr.com/blog/extra-hbm-requests-come-with-even-higher-prices-than-2027-contracts-says-microns-ceo-thats-upside-the-selloff-ignores?ref=yahoofinance&tlnk=yf-261222-8xh248qx",
+     "source": "TIKR",
+     "date": "2026-12-22"
     },
     {
-     "title": "Opinion: With Micron, \u201cthe Best Is Behind Us,\u201d per a Fast Money Panelist. A Flat 87% Margin Backs Him",
-     "url": "https://www.tikr.com/blog/micron-best-is-behind-us-flat-87-percent-margin-fast-money?ref=yahoofinance&tlnk=yf-261221-rx6p886c",
-     "source": "TIKR",
-     "date": "2026-12-21"
+     "title": "Why Micron Stock Dropped on Tuesday",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-dropped-tuesday-160239601.html",
+     "source": "Motley Fool",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -267,38 +267,32 @@
     "eps_growth": 795.4,
     "gross_margin": 0.85,
     "op_margin": 0.8,
-    "m1": 14.73,
-    "m3": -27.72,
-    "y1": 219.07,
-    "from_high": -36.86,
-    "vs_bench_3m": -22.56
+    "m1": 28.75,
+    "m3": -28.58,
+    "y1": 188.18,
+    "from_high": -38.99,
+    "vs_bench_3m": -23.49
    }
   },
   "GOOGL": {
    "text": [
     "Business: latest quarter sales +25%, earnings -26% vs a year ago; operating margin 33%.",
-    "Stock: +6% this month, -4% over a year, 29% below its 52-week high; behind the S&P 500 by 12 points over 3 months.",
+    "Stock: +9% this month, -6% over a year, 29% below its 52-week high; behind the S&P 500 by 10 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +35% away (55 analysts, 'strong_buy')",
+   "extra": "analysts' average target +36% away (56 analysts, 'strong_buy')",
    "news": [
     {
-     "title": "Wall St eyes fourth day of gains as Alphabet, Meta climb",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html",
-     "source": "Reuters",
-     "date": "2026-12-21"
+     "title": "Alphabet's Google Voluntarily Dismisses Lawsuit Against SerpApi",
+     "url": "https://finance.yahoo.com/technology/articles/alphabet-apos-google-voluntarily-dismisses-174536365.html",
+     "source": "MT Newswires",
+     "date": "2026-12-22"
     },
     {
-     "title": "Alphabet Stock Jumps as Google Unleashes New Gemini AI Model",
-     "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-jumps-google-unleashes-174211016.html",
-     "source": "GuruFocus.com",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Stock Market Midday, Dec. 21: Markets Edge Higher, Google's Gemini Helium Lifts Alphabet",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-21-173849643.html",
+     "title": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom)",
+     "url": "https://www.fool.com/investing/2026/12/22/this-ai-stock-will-beat-nvidia-in-2027-hint-it-s-not-alphabet-or-broadcom/",
      "source": "Motley Fool",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -306,38 +300,38 @@
     "eps_growth": -26.2,
     "gross_margin": 0.61,
     "op_margin": 0.33,
-    "m1": 6.4,
-    "m3": -17.38,
-    "y1": -3.9,
-    "from_high": -28.91,
-    "vs_bench_3m": -12.22
+    "m1": 8.76,
+    "m3": -14.59,
+    "y1": -5.88,
+    "from_high": -29.3,
+    "vs_bench_3m": -9.5
    }
   },
   "AAPL": {
    "text": [
     "Business: latest quarter sales +12%, earnings +14% vs a year ago; operating margin 33%.",
-    "Stock: -2% this month, +26% over a year, 5% below its 52-week high; ahead of the S&P 500 by 6 points over 3 months.",
+    "Stock: -0% this month, +25% over a year, 5% below its 52-week high; ahead of the S&P 500 by 6 points over 3 months.",
     "No clear gap between the latest results and the price move."
    ],
    "extra": "analysts' average target +3% away (38 analysts, 'buy')",
    "news": [
     {
-     "title": "What Could Apple (AAPL) Opening iPhone Replies to Rival Watches Mean in Japan?",
-     "url": "https://finance.yahoo.com/technology/articles/could-apple-aapl-opening-iphone-200627610.html",
-     "source": "Simply Wall St.",
-     "date": "2026-12-21"
+     "title": "Apple (AAPL): iPhone, Wearables, and Mac Sales Beat Expectations Ahead of Major Launch Cycle",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-iphone-wearables-mac-175729340.html",
+     "source": "Insider Monkey",
+     "date": "2026-12-22"
     },
     {
-     "title": "Last chance for millions of iPhone buyers to claim cash from Apple\u2019s $250M Siri settlement",
-     "url": "https://nypost.com/2026/12/21/business/last-chance-for-millions-of-iphone-buyers-to-claim-cash-from-apples-250m-siri-settlement/",
-     "source": "NY Post",
-     "date": "2026-12-21"
+     "title": "Apple Has Left Nvidia Behind in 2026. Is the AI King Losing Its Crown?",
+     "url": "https://247wallst.com/investing/2026/12/22/apple-has-left-nvidia-behind-in-2026-is-the-ai-king-losing-its-crown/",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-22"
     },
     {
-     "title": "Missed Apple's Run? What Holders Had To Believe",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/missed-apples-run-holders-had-190910920.html",
-     "source": "Simply Wall St.",
-     "date": "2026-12-21"
+     "title": "Apple\u2019s Next Big Move Could Catch Wall Street Off Guard",
+     "url": "https://247wallst.com/investing/2026/12/22/apples-next-big-move-could-catch-wall-street-off-guard/",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -345,38 +339,38 @@
     "eps_growth": 14.1,
     "gross_margin": 0.49,
     "op_margin": 0.33,
-    "m1": -2.16,
-    "m3": 0.64,
-    "y1": 25.96,
-    "from_high": -5.31,
-    "vs_bench_3m": 5.8
+    "m1": -0.35,
+    "m3": 1.37,
+    "y1": 25.17,
+    "from_high": -5.39,
+    "vs_bench_3m": 6.46
    }
   },
   "MSFT": {
    "text": [
     "Business: latest quarter sales +19%, earnings +32% vs a year ago; operating margin 47%.",
-    "Stock: -8% this month, -4% over a year, 18% below its 52-week high; behind the S&P 500 by 2 points over 3 months.",
+    "Stock: -6% this month, -5% over a year, 18% below its 52-week high; behind the S&P 500 by 3 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +38% away (54 analysts, 'strong_buy')",
+   "extra": "analysts' average target +39% away (54 analysts, 'strong_buy')",
    "news": [
     {
-     "title": "Citi Trims Its Microsoft Stock Target to $650 and Stays a Buyer",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/citi-trims-microsoft-stock-target-192637505.html",
-     "source": "GuruFocus.com",
-     "date": "2026-12-21"
+     "title": "Acora One Launches Four New AI Services to Help UK SMEs Adopt Microsoft Copilot Safely",
+     "url": "https://finance.yahoo.com/small-business/articles/acora-one-launches-four-ai-171900313.html",
+     "source": "PR Newswire",
+     "date": "2026-12-22"
     },
     {
-     "title": "Microsoft CEO Satya Nadella warns costs of defending against AI hackers could impose \u2018permanent tax on the world\u2019",
-     "url": "https://nypost.com/2026/12/21/business/microsoft-ceo-satya-nadella-warns-cost-of-defending-against-ai-hackers-could-impose-permanent-tax-on-the-world/",
-     "source": "NY Post",
-     "date": "2026-12-21"
+     "title": "Microsoft Corporation (MSFT) Outperformed on Accelerated Azure Cloud Business",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-corporation-msft-outperformed-accelerated-171825575.html",
+     "source": "Insider Monkey",
+     "date": "2026-12-22"
     },
     {
-     "title": "Top Bank Picks Palantir, Microsoft and Other 3 as AI Winners for 2027",
-     "url": "https://finance.yahoo.com/technology/ai/articles/top-bank-picks-palantir-microsoft-175429873.html",
-     "source": "GuruFocus.com",
-     "date": "2026-12-21"
+     "title": "Managed AI-SOC Operations Services Market Forecast to Grow from $8.52 Billion (2026) to $26.38 Billion by 2032, Profiling IBM, Microsoft, CrowdStrike & 16 Other",
+     "url": "https://finance.yahoo.com/technology/ai/articles/managed-ai-soc-operations-services-171600633.html",
+     "source": "GlobeNewswire",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -384,38 +378,38 @@
     "eps_growth": 32.3,
     "gross_margin": 0.68,
     "op_margin": 0.47,
-    "m1": -7.77,
-    "m3": -7.54,
-    "y1": -4.26,
-    "from_high": -17.65,
-    "vs_bench_3m": -2.38
+    "m1": -5.57,
+    "m3": -8.43,
+    "y1": -5.06,
+    "from_high": -18.02,
+    "vs_bench_3m": -3.34
    }
   },
   "META": {
    "text": [
     "Business: latest quarter sales +26%, earnings +265% vs a year ago; operating margin 38%.",
-    "Stock: +21% this month, +9% over a year, 7% below its 52-week high; ahead of the S&P 500 by 3 points over 3 months.",
+    "Stock: +31% this month, +12% over a year, 6% below its 52-week high; ahead of the S&P 500 by 4 points over 3 months.",
     "No clear gap between the latest results and the price move."
    ],
-   "extra": "analysts' average target +16% away (59 analysts, 'strong_buy')",
+   "extra": "analysts' average target +15% away (59 analysts, 'strong_buy')",
    "news": [
     {
-     "title": "Wall St eyes fourth day of gains as Alphabet, Meta climb",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html",
-     "source": "Reuters",
-     "date": "2026-12-21"
+     "title": "Meta (META) Draws New India Antitrust Probe Over Rival AI Assistants",
+     "url": "https://finance.yahoo.com/technology/ai/articles/meta-meta-draws-india-antitrust-170923281.html",
+     "source": "Simply Wall St.",
+     "date": "2026-12-22"
     },
     {
-     "title": "RBC Names Meta a 2027 Best Idea as Meta Stock Rises 3%",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-names-meta-2027-best-192626312.html",
-     "source": "GuruFocus.com",
-     "date": "2026-12-21"
+     "title": "Billionaire Daniel Loeb\u2019s Third Point Sold All 20 Million Warner Bros. Discovery Shares and Opened a $475 Million Meta Stake",
+     "url": "https://247wallst.com/investing/2026/12/22/billionaire-daniel-loebs-third-point-sold-all-20-million-warner-bros-discovery-shares-and-opened-a-475-million-meta-stake/",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-22"
     },
     {
-     "title": "Meta (META) Approved a Stock With No Votes. Who Signed Off?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-approved-stock-no-171603061.html",
-     "source": "Insider Monkey",
-     "date": "2026-12-21"
+     "title": "Judge: Advocates Can Proceed With 'Scam Ads' Suit Against Meta",
+     "url": "https://finance.yahoo.com/media-advertising/articles/judge-advocates-proceed-scam-ads-155949514.html",
+     "source": "MediaPost",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -423,36 +417,30 @@
     "eps_growth": 264.8,
     "gross_margin": 0.81,
     "op_margin": 0.38,
-    "m1": 21.3,
-    "m3": -1.81,
-    "y1": 9.13,
-    "from_high": -7.26,
-    "vs_bench_3m": 3.35
+    "m1": 30.87,
+    "m3": -1.36,
+    "y1": 11.7,
+    "from_high": -5.88,
+    "vs_bench_3m": 3.72
    }
   },
   "QQQ": {
    "text": [
-    "Stock: +5% this month, +12% over a year, 11% below its 52-week high; behind the S&P 500 by 4 points over 3 months."
+    "Stock: +10% this month, +9% over a year, 13% below its 52-week high; behind the S&P 500 by 5 points over 3 months."
    ],
    "extra": "",
    "news": [
     {
+     "title": "Prediction: The Invesco QQQ Trust Will Be the Top-Performing Index ETF in 2027",
+     "url": "https://www.fool.com/investing/2026/12/22/prediction-the-invesco-qqq-trust-will-be-the-top-performing-index-etf-in-2027/",
+     "source": "Motley Fool",
+     "date": "2026-12-22"
+    },
+    {
      "title": "QQQ Just Added Kimberly-Clark, a Diaper Stock With a 5% Yield",
-     "url": "https://247wallst.com/investing/2026/12/21/qqq-just-added-kimberly-clark-a-diaper-stock-with-a-5-yield/",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/qqq-just-added-kimberly-clark-164200094.html",
      "source": "24/7 Wall St.",
      "date": "2026-12-21"
-    },
-    {
-     "title": "QQQ Is the Growth Fund Everyone Knows. Fidelity\u2019s Blue Chip Growth ETF Has Averaged About 17.4% a Year Since 2020",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/qqq-growth-fund-everyone-knows-003349615.html",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-20"
-    },
-    {
-     "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/schg-vs-qqq-vs-vug-223317310.html",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-18"
     }
    ],
    "data": {
@@ -460,75 +448,44 @@
     "eps_growth": null,
     "gross_margin": null,
     "op_margin": null,
-    "m1": 4.94,
-    "m3": -9.44,
-    "y1": 11.65,
-    "from_high": -11.27,
-    "vs_bench_3m": -4.28
+    "m1": 9.56,
+    "m3": -10.06,
+    "y1": 8.54,
+    "from_high": -12.62,
+    "vs_bench_3m": -4.97
    }
   },
   "SPY": {
    "text": [
-    "Stock: +2% this month, +10% over a year, 6% below its 52-week high; ahead of the S&P 500 by 0 points over 3 months."
+    "Stock: +6% this month, +8% over a year, 7% below its 52-week high; behind the S&P 500 by 0 points over 3 months."
    ],
    "extra": "",
-   "news": [
-    {
-     "title": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
-     "url": "https://247wallst.com/investing/2026/12/21/voo-vs-spy-one-pulled-in-about-200-billion-in-2026-the-other-got-just-422-million/",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Everyone Knows SPY. The Second ETF Ever Launched Has Returned More Than 1,100% Over the Past 27 Years, Yet Few Investors Talk About It",
-     "url": "https://247wallst.com/investing/etf/2026/12/21/everyone-knows-spy-the-second-etf-ever-launched-has-returned-more-than-1100-over-the-past-27-years-yet-few-investors-talk-about-it/",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY\u2019s Rate",
-     "url": "https://finance.yahoo.com/markets/options/articles/spy-holders-pay-687-4-213346566.html",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-20"
-    }
-   ],
+   "news": [],
    "data": {
     "rev_growth": null,
     "eps_growth": null,
     "gross_margin": null,
     "op_margin": null,
-    "m1": 2.47,
-    "m3": -5.15,
-    "y1": 9.6,
-    "from_high": -6.15,
-    "vs_bench_3m": 0.01
+    "m1": 5.64,
+    "m3": -5.1,
+    "y1": 7.9,
+    "from_high": -6.77,
+    "vs_bench_3m": -0.01
    }
   },
   "TSM": {
    "text": [
     "Business: latest quarter sales +51%, earnings +69% vs a year ago; operating margin 58%.",
-    "Stock: +1% this month, +26% over a year, 27% below its 52-week high; behind the S&P 500 by 16 points over 3 months.",
+    "Stock: +8% this month, +20% over a year, 29% below its 52-week high; behind the S&P 500 by 18 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +67% away (20 analysts, 'strong_buy')",
+   "extra": "analysts' average target +73% away (20 analysts, 'strong_buy')",
    "news": [
     {
-     "title": "Can TSM's Texas Investment Boost Its Global Chip Industry Position?",
-     "url": "https://finance.yahoo.com/technology/articles/tsms-texas-investment-boost-global-141600566.html",
-     "source": "Zacks",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price at the End of 2027",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-taiwan-semiconductors-stock-price-095301922.html",
-     "source": "Motley Fool",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "The Zacks Analyst Blog Highlights Taiwan Semiconductor, Berkshire Hathaway, AstraZeneca, CSB and Vaso",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-taiwan-092000990.html",
-     "source": "Zacks",
-     "date": "2026-12-21"
+     "title": "Trump Calls Taiwan\u2019s Chips \u201cMade in China.\u201d TSMC\u2019s $288 Billion US Build Is Its Answer",
+     "url": "https://finance.yahoo.com/technology/articles/trump-calls-taiwan-chips-made-104922856.html",
+     "source": "TIKR",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -536,21 +493,27 @@
     "eps_growth": 68.7,
     "gross_margin": 0.66,
     "op_margin": 0.58,
-    "m1": 1.29,
-    "m3": -21.1,
-    "y1": 26.26,
-    "from_high": -26.84,
-    "vs_bench_3m": -15.93
+    "m1": 7.91,
+    "m3": -22.98,
+    "y1": 19.96,
+    "from_high": -29.45,
+    "vs_bench_3m": -17.9
    }
   },
   "CRDO": {
    "text": [
     "Business: latest quarter sales +101%, earnings +82% vs a year ago; operating margin 31%.",
-    "Stock: -17% this month, -29% over a year, 68% below its 52-week high; behind the S&P 500 by 44 points over 3 months.",
+    "Stock: -8% this month, -39% over a year, 70% below its 52-week high; behind the S&P 500 by 47 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +101% away (21 analysts, 'strong_buy')",
+   "extra": "analysts' average target +114% away (21 analysts, 'strong_buy')",
    "news": [
+    {
+     "title": "Credo Is Down 29.6% in 2026 While Marvell Nearly Doubled. Is It Time to Sell, or Load Up?",
+     "url": "https://www.tikr.com/blog/credo-is-down-29-6-in-2026-while-marvell-nearly-doubled-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261222-2m6xr5x3",
+     "source": "TIKR",
+     "date": "2026-12-22"
+    },
     {
      "title": "Credo Technology (CRDO) Pulled Back as Revenue Beat Falls Short of High Expectations",
      "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-crdo-pulled-back-161611092.html",
@@ -562,12 +525,6 @@
      "url": "https://www.tikr.com/blog/credo-falls-5-applied-optoelectronics-down-6-as-microns-68-billion-outlook-cools-ai-chip-rally?ref=yahoofinance&tlnk=yf-261218-cf85pvjv",
      "source": "TIKR",
      "date": "2026-12-18"
-    },
-    {
-     "title": "Chip Stocks Enter Bull Market \u2013 CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
-     "url": "https://stocktwits.com/news-articles/markets/equity/chip-stocks-enter-bull-market-crdo-lscc-cohr-mrvl-lead-year-end-rebound/cNddQcARaPh",
-     "source": "Stocktwits",
-     "date": "2026-12-18"
     }
    ],
    "data": {
@@ -575,21 +532,27 @@
     "eps_growth": 81.8,
     "gross_margin": 0.66,
     "op_margin": 0.31,
-    "m1": -16.95,
-    "m3": -49.21,
-    "y1": -29.42,
-    "from_high": -68.32,
-    "vs_bench_3m": -44.05
+    "m1": -7.62,
+    "m3": -52.42,
+    "y1": -38.55,
+    "from_high": -70.11,
+    "vs_bench_3m": -47.33
    }
   },
   "ALAB": {
    "text": [
     "Business: latest quarter sales +154%, earnings +98% vs a year ago; operating margin 26%.",
-    "Stock: +3% this month, +50% over a year, 56% below its 52-week high; behind the S&P 500 by 35 points over 3 months.",
+    "Stock: +15% this month, +26% over a year, 59% below its 52-week high; behind the S&P 500 by 38 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +49% away (24 analysts, 'buy')",
+   "extra": "analysts' average target +58% away (24 analysts, 'buy')",
    "news": [
+    {
+     "title": "Astera Labs Is Up 25% in 2026. Marvell Says Part of Its Plan Has \u201cNo Longer a Market\u201d",
+     "url": "https://www.tikr.com/blog/astera-labs-is-up-25-in-2026-marvell-says-part-of-its-plan-has-no-longer-a-market?ref=yahoofinance&tlnk=yf-261222-8fvxjjrc",
+     "source": "TIKR",
+     "date": "2026-12-22"
+    },
     {
      "title": "Astera: 3 Key Takeaways for Long-Term Investors",
      "url": "https://www.fool.com/earnings/takeaways/2026/12/19/astera-3-key-takeaways-for-long-term-investors/",
@@ -598,14 +561,8 @@
     },
     {
      "title": "Why Is Astera Labs Stock Going Up?",
-     "url": "https://www.trefis.com/stock/alab/articles/636808/why-is-astera-labs-stock-going-up/2026-12-18",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-astera-labs-stock-going-155235250.html",
      "source": "Trefis",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "Why Astera Labs Stock Soared This Week",
-     "url": "https://www.fool.com/coverage/market-movers/2026/12/18/why-astera-labs-stock-soared-this-week/",
-     "source": "Motley Fool",
      "date": "2026-12-18"
     }
    ],
@@ -614,38 +571,38 @@
     "eps_growth": 98.0,
     "gross_margin": 0.74,
     "op_margin": 0.26,
-    "m1": 3.36,
-    "m3": -39.83,
-    "y1": 49.92,
-    "from_high": -56.21,
-    "vs_bench_3m": -34.67
+    "m1": 14.62,
+    "m3": -42.65,
+    "y1": 25.74,
+    "from_high": -58.61,
+    "vs_bench_3m": -37.57
    }
   },
   "LITE": {
    "text": [
     "Business: latest quarter sales +136%, earnings +6980% vs a year ago; operating margin 23%.",
-    "Stock: +28% this month, +103% over a year, 40% below its 52-week high; behind the S&P 500 by 23 points over 3 months.",
+    "Stock: +35% this month, +67% over a year, 46% below its 52-week high; behind the S&P 500 by 29 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +50% away (25 analysts, 'buy')",
+   "extra": "analysts' average target +66% away (25 analysts, 'buy')",
    "news": [
     {
-     "title": "Photonic Crystals Market Forecast to Grow from $64.3 Billion (2024) to $108.7 Billion by 2030, Profiling Corning, IPG Photonics, Lumentum & Other Key Players",
-     "url": "https://finance.yahoo.com/technology/articles/photonic-crystals-market-forecast-grow-151200117.html",
-     "source": "GlobeNewswire",
-     "date": "2026-12-21"
+     "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade \u2014 LITE, AXTI, AAOI Also Fall",
+     "url": "https://stocktwits.com/news-articles/markets/equity/cohr-stock-plunges-as-chip-export-curbs-rattle-ai-infrastructure-trade-lite-axti-aaoi-also-fall/cNdhNzMRaI3",
+     "source": "Stocktwits",
+     "date": "2026-12-22"
     },
     {
-     "title": "Is Lumentum Holdings Stock Outperforming the S&P 500?",
-     "url": "https://www.barchart.com/story/news/9379605/is-lumentum-holdings-stock-outperforming-the-s-p-500",
-     "source": "Barchart",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Lumentum Soars 20% in a Week, Marvell Up 18%, as China Says Trump Is \u201cWilling to Export More Chips\u201d",
-     "url": "https://www.tikr.com/blog/lumentum-soars-20-in-a-week-marvell-up-18-as-china-says-trump-is-willing-to-export-more-chips?ref=yahoofinance&tlnk=yf-261219-7f29pcff",
+     "title": "Lumentum Is Up 79% in 2026 as Amazon Backs a New Laser Rival: Take Profits, or Buy More?",
+     "url": "https://www.tikr.com/blog/lumentum-is-up-79-in-2026-as-amazon-backs-a-new-laser-rival-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261222-3rg5p43c",
      "source": "TIKR",
-     "date": "2026-12-19"
+     "date": "2026-12-22"
+    },
+    {
+     "title": "LRCX, MRVL, and LITE compared: valuation, growth, and risk",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/lrcx-mrvl-lite-compared-valuation-132930136.html",
+     "source": "Investing.com",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -653,38 +610,38 @@
     "eps_growth": 6980.0,
     "gross_margin": 0.48,
     "op_margin": 0.23,
-    "m1": 27.8,
-    "m3": -27.68,
-    "y1": 102.87,
-    "from_high": -40.16,
-    "vs_bench_3m": -22.51
+    "m1": 34.56,
+    "m3": -33.86,
+    "y1": 66.84,
+    "from_high": -45.78,
+    "vs_bench_3m": -28.78
    }
   },
   "DELL": {
    "text": [
     "Business: latest quarter sales +103%, earnings +287% vs a year ago; operating margin 11%.",
-    "Stock: +13% this month, +190% over a year, 41% below its 52-week high; behind the S&P 500 by 31 points over 3 months.",
+    "Stock: +23% this month, +174% over a year, 42% below its 52-week high; behind the S&P 500 by 32 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +35% away (26 analysts, 'buy')",
+   "extra": "analysts' average target +38% away (26 analysts, 'buy')",
    "news": [
     {
-     "title": "Trump thanks Musk, Dells, Anthropic co-founder for Account contributions",
-     "url": "https://finance.yahoo.com/video/trump-thanks-musk-dells-anthropic-co-founder-for-account-contributions-202149116.html",
-     "source": "Yahoo Finance Video",
-     "date": "2026-12-21"
+     "title": "Dell Technologies (DELL) is an Incredible Growth Stock: 3 Reasons Why",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-incredible-growth-164503830.html",
+     "source": "Zacks",
+     "date": "2026-12-22"
     },
     {
-     "title": "Dell Is Up 181% This Year and Bloom Energy 143%. Only One Solves the Data Center Power Bottleneck",
-     "url": "https://247wallst.com/investing/2026/12/21/dell-is-up-181-this-year-and-bloom-energy-143-only-one-solves-the-data-center-power-bottleneck/",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-21"
+     "title": "DELL's AI Momentum Accelerates: Can HPE and SMCI Slow Its Growth?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/dells-ai-momentum-accelerates-hpe-150600488.html",
+     "source": "Zacks",
+     "date": "2026-12-22"
     },
     {
-     "title": "Dell Could Be Entering a New Upgrade Cycle That Extends Beyond AI",
-     "url": "https://247wallst.com/investing/2026/12/21/dell-could-be-entering-a-new-upgrade-cycle-that-extends-beyond-ai/",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-21"
+     "title": "3D XPoint Technology Market Forecast to Grow from $1.96 Billion (2026) to $3.63 Billion by 2030, Profiling Intel, Micron Technology, Dell Technologies & Hewlett",
+     "url": "https://finance.yahoo.com/technology/articles/3d-xpoint-technology-market-forecast-145800155.html",
+     "source": "GlobeNewswire",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -692,21 +649,27 @@
     "eps_growth": 286.8,
     "gross_margin": 0.2,
     "op_margin": 0.11,
-    "m1": 12.75,
-    "m3": -35.72,
-    "y1": 189.65,
-    "from_high": -40.75,
-    "vs_bench_3m": -30.55
+    "m1": 23.49,
+    "m3": -37.47,
+    "y1": 174.45,
+    "from_high": -42.27,
+    "vs_bench_3m": -32.38
    }
   },
   "BE": {
    "text": [
     "Business: latest quarter sales +138% vs a year ago; operating margin 14%.",
-    "Stock: +25% this month, +162% over a year, 40% below its 52-week high; behind the S&P 500 by 19 points over 3 months.",
+    "Stock: +41% this month, +126% over a year, 43% below its 52-week high; behind the S&P 500 by 22 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +33% away (26 analysts, 'buy')",
+   "extra": "analysts' average target +39% away (26 analysts, 'buy')",
    "news": [
+    {
+     "title": "Another Pipeline Delay Just Hit the AI Project Bloom Energy Is Counting On. Is BE Stock at Risk?",
+     "url": "https://www.fool.com/investing/2026/12/21/another-pipeline-delay-just-hit-the-ai-project-bloom-energy-is-counting-on-is-be-stock-at-risk/",
+     "source": "Motley Fool",
+     "date": "2026-12-21"
+    },
     {
      "title": "Bloom Energy (BE) Pulled Back Along with Broader Semiconductor Stocks",
      "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-pulled-back-along-171425857.html",
@@ -718,12 +681,6 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-sees-key-fuel-171417436.html",
      "source": "Simply Wall St.",
      "date": "2026-12-21"
-    },
-    {
-     "title": "Bloom Energy Is Up 116% in 2026 and Oracle Is Fully Funded: Take Profits, or Buy More?",
-     "url": "https://www.tikr.com/blog/bloom-energy-is-up-116-in-2026-and-oracle-is-fully-funded-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261221-65wqmcc7",
-     "source": "TIKR",
-     "date": "2026-12-21"
     }
    ],
    "data": {
@@ -731,37 +688,37 @@
     "eps_growth": null,
     "gross_margin": 0.32,
     "op_margin": 0.14,
-    "m1": 25.05,
-    "m3": -23.98,
-    "y1": 162.09,
-    "from_high": -40.16,
-    "vs_bench_3m": -18.82
+    "m1": 41.04,
+    "m3": -27.02,
+    "y1": 126.1,
+    "from_high": -42.83,
+    "vs_bench_3m": -21.94
    }
   },
   "LLY": {
    "text": [
     "Business: latest quarter sales +39%, earnings +16% vs a year ago; operating margin 51%.",
-    "Stock: -3% this month, +25% over a year, 11% below its 52-week high; ahead of the S&P 500 by 17 points over 3 months.",
+    "Stock: -2% this month, +24% over a year, 10% below its 52-week high; ahead of the S&P 500 by 20 points over 3 months.",
     "No clear gap between the latest results and the price move."
    ],
-   "extra": "analysts' average target +17% away (30 analysts, 'buy')",
+   "extra": "analysts' average target +16% away (30 analysts, 'buy')",
    "news": [
+    {
+     "title": "Truist Sees 30% Upside in Eli Lilly, and the Reason Has Nothing to Do With Next Year",
+     "url": "https://www.tikr.com/blog/truist-sees-30-upside-in-eli-lilly-and-the-reason-has-nothing-to-do-with-next-year?ref=yahoofinance&tlnk=yf-261222-68v3297c",
+     "source": "TIKR",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy?",
+     "url": "https://247wallst.com/investing/2026/12/21/novo-nordisk-stock-at-11-times-earnings-vs-eli-lilly-at-43-which-is-the-better-buy/",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-21"
+    },
     {
      "title": "Eli Lilly (LLY) Won the Vote Overwhelmingly. Why Did It Still Lose?",
      "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-won-vote-171601950.html",
      "source": "Insider Monkey",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Eli Lilly (LLY) Is Under Fresh Obesity Drug Price Pressure",
-     "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-under-fresh-171100343.html",
-     "source": "Simply Wall St.",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Update: Truist Securities Raises Price Target on Eli Lilly to $1,708 From $1,612, Keeps Buy Rating",
-     "url": "https://finance.yahoo.com/healthcare/articles/truist-securities-raises-price-target-170456307.html",
-     "source": "MT Newswires",
      "date": "2026-12-21"
     }
    ],
@@ -770,38 +727,38 @@
     "eps_growth": 16.3,
     "gross_margin": 0.84,
     "op_margin": 0.51,
-    "m1": -2.96,
-    "m3": 12.19,
-    "y1": 24.81,
-    "from_high": -11.12,
-    "vs_bench_3m": 17.35
+    "m1": -1.7,
+    "m3": 15.19,
+    "y1": 24.34,
+    "from_high": -10.23,
+    "vs_bench_3m": 20.28
    }
   },
   "HOOD": {
    "text": [
     "Business: latest quarter sales +12%, earnings -16% vs a year ago; operating margin 46%.",
-    "Stock: +10% this month, -36% over a year, 40% below its 52-week high; behind the S&P 500 by 34 points over 3 months.",
+    "Stock: +19% this month, -39% over a year, 42% below its 52-week high; behind the S&P 500 by 35 points over 3 months.",
     "Results and price are both weakening: the drop lines up with slowing business."
    ],
-   "extra": "analysts' average target +54% away (32 analysts, 'buy')",
+   "extra": "analysts' average target +57% away (32 analysts, 'buy')",
    "news": [
     {
-     "title": "Robinhood's AI Trading Expansion: Growth Driver or Regulatory Risk?",
-     "url": "https://finance.yahoo.com/technology/ai/articles/robinhoods-ai-trading-expansion-growth-162300816.html",
-     "source": "Zacks",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Mizuho Adjusts Price Target on Robinhood Markets to $110 From $130",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-adjusts-price-target-robinhood-110603420.html",
-     "source": "MT Newswires",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Kalshi Faces a Supreme Court Test. Robinhood\u2019s $173 Million Event-Contract Line Has a Big Problem",
-     "url": "https://www.tikr.com/blog/kalshi-faces-a-supreme-court-test-robinhoods-173-million-event-contract-line-has-a-big-problem?ref=yahoofinance&tlnk=yf-261221-5pmjc9mv",
+     "title": "Robinhood Soars [12%] in a Week as It Opens Trading to ChatGPT, Muse and Grok Bot",
+     "url": "https://www.tikr.com/blog/robinhood-stock-ai-agent-trading?ref=yahoofinance&tlnk=yf-261222-ccf9v4x2",
      "source": "TIKR",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Cantor Fitzgerald Cut Its Robinhood Target to $105 From $120. It Still Sees 40% Upside",
+     "url": "https://www.tikr.com/blog/cantor-fitzgerald-cut-its-robinhood-target-to-105-from-120-it-still-sees-40-upside?ref=yahoofinance&tlnk=yf-261222-cj27fchm",
+     "source": "TIKR",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "At Mar-a-Lago event, Robinhood CEO says the new American Dream is a Trump Account you get at birth",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/mar-lago-event-robinhood-ceo-140032645.html",
+     "source": "Fortune",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -809,38 +766,38 @@
     "eps_growth": -16.4,
     "gross_margin": 0.91,
     "op_margin": 0.46,
-    "m1": 9.91,
-    "m3": -39.28,
-    "y1": -35.6,
-    "from_high": -40.47,
-    "vs_bench_3m": -34.11
+    "m1": 18.56,
+    "m3": -39.93,
+    "y1": -39.26,
+    "from_high": -41.84,
+    "vs_bench_3m": -34.84
    }
   },
   "SPCX": {
    "text": [
     "Business: latest quarter sales +161% vs a year ago; operating margin 2%.",
-    "Stock: +10% this month, \u2013 over a year, 32% below its 52-week high; ahead of the S&P 500 by 4 points over 3 months.",
+    "Stock: +17% this month, \u2013 over a year, 34% below its 52-week high; ahead of the S&P 500 by 6 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +65% away (39 analysts, 'buy')",
+   "extra": "analysts' average target +69% away (40 analysts, 'buy')",
    "news": [
     {
-     "title": "Musk Said Kids Would Get SpaceX Shares \u201ca Few Days Before Christmas.\u201d He Delivered. Holders Shouldn\u2019t Expect It to Stop",
-     "url": "https://www.tikr.com/blog/musk-said-kids-would-get-spacex-shares-a-few-days-before-christmas-he-delivered-holders-shouldnt-expect-it-to-stop?ref=yahoofinance&tlnk=yf-261221-cc3vpv33",
-     "source": "TIKR",
-     "date": "2026-12-21"
+     "title": "AST SpaceMobile Is Down 7% Today and 58% This Year Despite a Big Three Wireless Carrier Win. Can ASTS Hit $53 by 2028?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-down-7-today-175711262.html",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-22"
     },
     {
-     "title": "Musk Moved Starship to \u201cTomorrow.\u201d SpaceX Then Disclosed a \u201cSignificant Leak.\u201d Today\u2019s Double Catch Matters More Than the Date",
-     "url": "https://www.tikr.com/blog/musk-moved-starship-to-tomorrow-spacex-then-disclosed-a-significant-leak-todays-double-catch-matters-more-than-the-date?ref=yahoofinance&tlnk=yf-261221-95h26736",
-     "source": "TIKR",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Why Is SpaceX Worth 34 Times Paccar?",
-     "url": "https://www.trefis.com/stock/spcx/articles/636975/why-is-spacex-worth-34-times-paccar/2026-12-21",
+     "title": "Has SpaceX's Listing Hurt Rocket Lab Stock?",
+     "url": "https://www.trefis.com/stock/rklb/articles/637518/has-spacex-s-listing-hurt-rocket-lab-stock/2026-12-22",
      "source": "Trefis",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Morgan Stanley Sees a 2027 Twist for SpaceX and Tesla Stocks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-2027-twist-171050744.html",
+     "source": "GuruFocus.com",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -848,38 +805,38 @@
     "eps_growth": null,
     "gross_margin": 0.57,
     "op_margin": 0.02,
-    "m1": 10.1,
-    "m3": -1.5,
+    "m1": 16.68,
+    "m3": 0.51,
     "y1": null,
-    "from_high": -32.46,
-    "vs_bench_3m": 3.67
+    "from_high": -33.92,
+    "vs_bench_3m": 5.59
    }
   },
   "PANW": {
    "text": [
     "Business: latest quarter sales +39%, earnings +21% vs a year ago; operating margin 5%.",
-    "Stock: +37% this month, +168% over a year, 1% below its 52-week high; ahead of the S&P 500 by 38 points over 3 months.",
+    "Stock: +44% this month, +164% over a year, 2% below its 52-week high; ahead of the S&P 500 by 30 points over 3 months.",
     "Strong results and a price near its high: business and stock are moving together."
    ],
-   "extra": "analysts' average target -13% away (54 analysts, 'buy')",
+   "extra": "analysts' average target -12% away (54 analysts, 'buy')",
    "news": [
     {
-     "title": "Citizens JMP Raises Its Palo Alto Networks Target to $525. Is It Still Too Low?",
-     "url": "https://www.tikr.com/blog/citizens-jmp-raises-its-palo-alto-networks-target-to-525-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261221-39323372",
+     "title": "Palo Alto Networks (PANW) Integrated Prisma AIRS Into A Major AI Services Platform",
+     "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-panw-integrated-160959166.html",
+     "source": "Simply Wall St.",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Encryption Upgrades Now Run on \u201cAI Timelines,\u201d Not Quantum, Warns a Palo Alto Executive. That Pulls Demand Forward",
+     "url": "https://www.tikr.com/blog/encryption-upgrades-now-run-on-ai-timelines-not-quantum-warns-a-palo-alto-executive-that-pulls-demand-forward?ref=yahoofinance&tlnk=yf-261222-mfvh6x86",
      "source": "TIKR",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "Did You Miss Palo Alto Networks Stock's Run?",
-     "url": "https://www.trefis.com/stock/panw/articles/637120/did-you-miss-palo-alto-networks-stock-s-run/2026-12-21",
-     "source": "Trefis",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "PANW to Acquire Clutch Security: Can It Secure AI Agent Identities?",
-     "url": "https://finance.yahoo.com/technology/ai/articles/panw-acquire-clutch-security-secure-124900416.html",
-     "source": "Zacks",
-     "date": "2026-12-21"
+     "title": "Nadella Warns AI Cyberattacks Could Be a \u201cPermanent Tax on the World.\u201d Palo Alto Is First in Line to Collect",
+     "url": "https://www.tikr.com/blog/nadella-warns-ai-cyberattacks-could-be-a-permanent-tax-on-the-world-palo-alto-is-first-in-line-to-collect?ref=yahoofinance&tlnk=yf-261222-6pp22g32",
+     "source": "TIKR",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -887,38 +844,38 @@
     "eps_growth": 21.3,
     "gross_margin": 0.69,
     "op_margin": 0.05,
-    "m1": 37.48,
-    "m3": 32.77,
-    "y1": 167.55,
-    "from_high": -1.23,
-    "vs_bench_3m": 37.93
+    "m1": 43.63,
+    "m3": 25.38,
+    "y1": 163.86,
+    "from_high": -2.06,
+    "vs_bench_3m": 30.47
    }
   },
   "INTC": {
    "text": [
     "Business: latest quarter sales +21%, earnings -33% vs a year ago; operating margin 10%.",
-    "Stock: +4% this month, +60% over a year, 59% below its 52-week high; behind the S&P 500 by 48 points over 3 months.",
+    "Stock: +9% this month, +51% over a year, 61% below its 52-week high; behind the S&P 500 by 49 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +50% away (42 analysts, 'buy')",
+   "extra": "analysts' average target +56% away (42 analysts, 'buy')",
    "news": [
     {
-     "title": "Glass Materials for Advanced Semiconductor Packaging Report 2027-2037: AI and HPC Demand Drives Shift to Glass Core Substrates and Interposers, Profiling Cornin",
-     "url": "https://finance.yahoo.com/technology/articles/glass-materials-advanced-semiconductor-packaging-201800354.html",
-     "source": "GlobeNewswire",
-     "date": "2026-12-21"
+     "title": "Intel Or NVIDIA For The AI Build-Out?",
+     "url": "https://www.trefis.com/stock/intc/articles/637475/intel-or-nvidia-for-the-ai-build-out/2026-12-22",
+     "source": "Trefis",
+     "date": "2026-12-22"
     },
     {
-     "title": "What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/does-intel-intc-prove-lawsuit-181057419.html",
-     "source": "Simply Wall St.",
-     "date": "2026-12-21"
+     "title": "Top Midday Stories: Intel Reportedly Secures Major Chip Commitments From Chinese Firms; Shell to Sell Silicon Ranch Stake to Apollo for $1.46 Billion",
+     "url": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-intel-reportedly-170326000.html",
+     "source": "MT Newswires",
+     "date": "2026-12-22"
     },
     {
-     "title": "Jim Cramer\u2019s Intel exit leaves $95 share buyers down 38%",
-     "url": "https://www.thestreet.com/investing/stocks/jim-cramers-intel-exit-leaves-95-share-buyers-down-38",
-     "source": "TheStreet",
-     "date": "2026-12-21"
+     "title": "Intel Slides 6% as Congress Sends Sweeping China Chip Curbs to Trump, Cooling a Rally That Has Lifted the Stock 54% This Year",
+     "url": "https://247wallst.com/investing/2026/12/22/intel-slides-4-as-congress-sends-sweeping-china-chip-curbs-to-trump-cooling-a-rally-that-has-lifted-the-stock-54-this-year/",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -926,38 +883,38 @@
     "eps_growth": -32.7,
     "gross_margin": 0.4,
     "op_margin": 0.1,
-    "m1": 4.05,
-    "m3": -53.19,
-    "y1": 59.8,
-    "from_high": -59.27,
-    "vs_bench_3m": -48.03
+    "m1": 8.64,
+    "m3": -54.56,
+    "y1": 51.3,
+    "from_high": -60.86,
+    "vs_bench_3m": -49.47
    }
   },
   "NOW": {
    "text": [
     "Business: latest quarter sales +20%, earnings -44% vs a year ago; operating margin 13%.",
-    "Stock: -11% this month, -49% over a year, 50% below its 52-week high; behind the S&P 500 by 37 points over 3 months.",
+    "Stock: -11% this month, -50% over a year, 51% below its 52-week high; behind the S&P 500 by 39 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +86% away (46 analysts, 'strong_buy')",
+   "extra": "analysts' average target +89% away (46 analysts, 'strong_buy')",
    "news": [
     {
-     "title": "NowVertical Group Inc. (TSX-V:NOW) Partners with Google Cloud to Launch Atalaya, an AI-Powered Fraud and Collusion Intelligence Solution for Latin America",
-     "url": "https://canadianmarkets.news/nowvertical-group-inc-tsx-vnow-partners-with-google-cloud-to-launch-atalaya-an-ai-powered-fraud-and-collusion-intelligence-solution-for-latin-america/",
-     "source": "CanadianMarkets.news",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "IBM vs. ServiceNow: What Revenue Trends Tell Investors About These Tech Stocks",
-     "url": "https://www.fool.com/coverage/charts/2026/12/20/ibm-vs-servicenow-what-revenue-trends-tell-investors-about-these-tech-stocks/",
-     "source": "Motley Fool",
-     "date": "2026-12-20"
-    },
-    {
-     "title": "ServiceNow (NOW) Deepens Its UK Cloud And AI Partner Ecosystem",
-     "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-deepens-uk-cloud-231512761.html",
+     "title": "ServiceNow (NOW) Draws Securities Class Action Over AI Subscription Disclosures",
+     "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-draws-securities-class-161029359.html",
      "source": "Simply Wall St.",
-     "date": "2026-12-18"
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Down 49%, ServiceNow Stock Is on Pace for Its Worst Year Ever. Time to Buy the Dip?",
+     "url": "https://247wallst.com/investing/2026/12/22/down-49-servicenow-stock-is-on-pace-for-its-worst-year-ever-time-to-buy-the-dip/",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Anthropic Is Working \u201cto Replace as Many Third-Party Dependencies\u201d as It Can, Says Its CEO. That\u2019s Bad News for Salesforce and ServiceNow",
+     "url": "https://www.tikr.com/blog/anthropic-is-working-to-replace-as-many-third-party-dependencies-as-it-can-says-its-ceo-thats-bad-news-for-salesforce-and-servicenow?ref=yahoofinance&tlnk=yf-261222-x8967rw6",
+     "source": "TIKR",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -965,38 +922,38 @@
     "eps_growth": -44.2,
     "gross_margin": 0.73,
     "op_margin": 0.13,
-    "m1": -11.15,
-    "m3": -42.36,
-    "y1": -48.52,
-    "from_high": -50.5,
-    "vs_bench_3m": -37.2
+    "m1": -10.91,
+    "m3": -44.56,
+    "y1": -49.75,
+    "from_high": -51.07,
+    "vs_bench_3m": -39.47
    }
   },
   "CSCO": {
    "text": [
     "Business: latest quarter sales +24%, earnings +58% vs a year ago; operating margin 27%.",
-    "Stock: +39% this month, +75% over a year, 0% below its 52-week high; ahead of the S&P 500 by 30 points over 3 months.",
+    "Stock: +43% this month, +68% over a year, 2% below its 52-week high; ahead of the S&P 500 by 27 points over 3 months.",
     "Strong results and a price near its high: business and stock are moving together."
    ],
-   "extra": "Next earnings: Feb 10; analysts' average target -2% away (24 analysts, 'buy')",
+   "extra": "Next earnings: Feb 10; analysts' average target -0% away (24 analysts, 'buy')",
    "news": [
     {
-     "title": "HPE vs. CSCO: Which AI Networking Stock Has an Edge Right Now?",
-     "url": "https://finance.yahoo.com/technology/ai/articles/hpe-vs-csco-ai-networking-142500013.html",
-     "source": "Zacks",
-     "date": "2026-12-21"
+     "title": "Is Cisco Systems (CSCO) Facing A Slower AI Data Center Buildout?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-facing-slower-170948769.html",
+     "source": "Simply Wall St.",
+     "date": "2026-12-22"
     },
     {
-     "title": "IoT Connectivity Management Platforms and eSIM Report: CMP Revenues Forecast to Grow from $1.1 Billion (2025) to $1.8 Billion by 2030, Profiling Cisco, Aeris, T",
-     "url": "https://finance.yahoo.com/technology/articles/iot-connectivity-management-platforms-esim-142300298.html",
-     "source": "GlobeNewswire",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Cisco Stock Is Up 70% in 2026 and Just Passed Its Average Price Target",
-     "url": "https://247wallst.com/investing/2026/12/20/cisco-stock-is-up-70-in-2026-and-just-passed-its-average-price-target/",
+     "title": "The AI Boom Could Put Cisco Back in the Spotlight",
+     "url": "https://247wallst.com/investing/2026/12/22/the-ai-boom-could-put-cisco-back-in-the-spotlight/",
      "source": "24/7 Wall St.",
-     "date": "2026-12-20"
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Cisco\u2019s CFO Says He\u2019s \u201cNever Seen More Opportunity\u201d in His 27 Years at the Company",
+     "url": "https://247wallst.com/investing/2026/12/22/ciscos-cfo-says-hes-never-seen-more-opportunity-in-his-27-years-at-the-company/",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -1004,38 +961,38 @@
     "eps_growth": 58.3,
     "gross_margin": 0.64,
     "op_margin": 0.27,
-    "m1": 39.44,
-    "m3": 24.54,
-    "y1": 74.78,
-    "from_high": -0.23,
-    "vs_bench_3m": 29.7
+    "m1": 42.99,
+    "m3": 22.25,
+    "y1": 68.34,
+    "from_high": -2.08,
+    "vs_bench_3m": 27.34
    }
   },
   "CRM": {
    "text": [
     "Business: latest quarter sales +13%, earnings +13% vs a year ago; operating margin 21%.",
-    "Stock: -15% this month, -39% over a year, 42% below its 52-week high; behind the S&P 500 by 28 points over 3 months.",
+    "Stock: -14% this month, -40% over a year, 42% below its 52-week high; behind the S&P 500 by 30 points over 3 months.",
     "No clear gap between the latest results and the price move."
    ],
-   "extra": "analysts' average target +57% away (54 analysts, 'buy')",
+   "extra": "analysts' average target +59% away (54 analysts, 'buy')",
    "news": [
     {
-     "title": "Arista Networks vs. Salesforce: Which Tech Stock Is Enjoying the Better Revenue Trend?",
-     "url": "https://www.fool.com/coverage/charts/2026/12/21/arista-networks-vs-salesforce-which-tech-stock-is-enjoying-the-better-revenue-trend/",
+     "title": "Salesforce Is Down by 36% in 5 Years. This Is Getting Ridiculous.",
+     "url": "https://www.fool.com/investing/2026/12/22/salesforce-is-down-by-36-in-5-years-this-is-getting-ridiculous/",
      "source": "Motley Fool",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "Salesforce Downgraded at KeyBanc on AI Concerns",
-     "url": "https://finance.yahoo.com/technology/ai/articles/salesforce-downgraded-keybanc-ai-concerns-155313703.html",
-     "source": "GuruFocus.com",
-     "date": "2026-12-21"
+     "title": "Salesforce CEO dismissed the 'SaaSpocalypse.' Now it's back",
+     "url": "https://www.thestreet.com/investing/salesforce-ceo-benioff-saaspocalypse-returns",
+     "source": "TheStreet",
+     "date": "2026-12-22"
     },
     {
-     "title": "Opinion: AI Will Be \u201c30, 40% of IT Budgets,\u201d per Dan Ives. Microsoft Collects; Salesforce Has to Fight",
-     "url": "https://www.tikr.com/blog/opinion-ai-will-be-30-40-of-it-budgets-per-dan-ives-microsoft-collects-salesforce-has-to-fight?ref=yahoofinance&tlnk=yf-261220-r465m5vv",
-     "source": "TIKR",
-     "date": "2026-12-20"
+     "title": "Salesforce (CRM): Strongest Net New Order Value Growth in 4 Years Validates AI Agent Strategy",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-strongest-net-order-143818676.html",
+     "source": "Insider Monkey",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -1043,38 +1000,38 @@
     "eps_growth": 12.8,
     "gross_margin": 0.77,
     "op_margin": 0.21,
-    "m1": -14.64,
-    "m3": -32.92,
-    "y1": -38.9,
-    "from_high": -41.57,
-    "vs_bench_3m": -27.76
+    "m1": -14.46,
+    "m3": -34.97,
+    "y1": -40.15,
+    "from_high": -42.31,
+    "vs_bench_3m": -29.88
    }
   },
   "TXN": {
    "text": [
     "Business: latest quarter sales +28%, earnings +77% vs a year ago; operating margin 41%.",
-    "Stock: +4% this month, +72% over a year, 10% below its 52-week high; ahead of the S&P 500 by 15 points over 3 months.",
+    "Stock: +9% this month, +67% over a year, 13% below its 52-week high; ahead of the S&P 500 by 11 points over 3 months.",
     "No clear gap between the latest results and the price move."
    ],
-   "extra": "analysts' average target +15% away (29 analysts, 'buy')",
+   "extra": "analysts' average target +19% away (29 analysts, 'buy')",
    "news": [
     {
+     "title": "Are You Looking for a Top Momentum Pick? Why Texas Instruments (TXN) is a Great Choice",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/looking-top-momentum-pick-why-160003597.html",
+     "source": "Zacks",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Radiation Hardened Electronics Market Forecast to Grow from $2.04 Billion (2026) to $3.09 Billion by 2033, Profiling Microchip Technology, BAE Systems, Texas In",
+     "url": "https://finance.yahoo.com/technology/articles/radiation-hardened-electronics-market-forecast-203900370.html",
+     "source": "GlobeNewswire",
+     "date": "2026-12-21"
+    },
+    {
      "title": "SEALSQ Targets $50 Million in 2027 Revenue as Texas Instruments Deal Takes Shape",
-     "url": "https://www.marketbeat.com/instant-alerts/event-sealsq-targets-50-million-in-2027-revenue-as-texas-instruments-deal-takes-shape-2026-12-18/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sealsq-targets-50-million-2027-211218286.html",
      "source": "MarketBeat",
      "date": "2026-12-18"
-    },
-    {
-     "title": "Why Texas Instruments Stock Is Up 5.4% And What's Next",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-texas-instruments-stock-5-180812150.html",
-     "source": "Simply Wall St.",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "One Analog Recovery Clue Points to $385 for Texas Instruments in 2027",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/one-analog-recovery-clue-points-174730641.html",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-17"
     }
    ],
    "data": {
@@ -1082,38 +1039,38 @@
     "eps_growth": 77.0,
     "gross_margin": 0.6,
     "op_margin": 0.41,
-    "m1": 3.74,
-    "m3": 9.75,
-    "y1": 71.91,
-    "from_high": -10.37,
-    "vs_bench_3m": 14.91
+    "m1": 9.26,
+    "m3": 6.22,
+    "y1": 67.02,
+    "from_high": -12.87,
+    "vs_bench_3m": 11.3
    }
   },
   "ANET": {
    "text": [
     "Business: latest quarter sales +58%, earnings +82% vs a year ago; operating margin 44%.",
-    "Stock: +22% this month, +86% over a year, 0% below its 52-week high; ahead of the S&P 500 by 18 points over 3 months.",
+    "Stock: +34% this month, +71% over a year, 3% below its 52-week high; ahead of the S&P 500 by 16 points over 3 months.",
     "Strong results and a price near its high: business and stock are moving together."
    ],
-   "extra": "analysts' average target +8% away (29 analysts, 'strong_buy')",
+   "extra": "analysts' average target +11% away (29 analysts, 'strong_buy')",
    "news": [
     {
-     "title": "Arista Networks vs. Salesforce: Which Tech Stock Is Enjoying the Better Revenue Trend?",
-     "url": "https://www.fool.com/coverage/charts/2026/12/21/arista-networks-vs-salesforce-which-tech-stock-is-enjoying-the-better-revenue-trend/",
+     "title": "Arista Networks vs. Axon Enterprise: Which Company Is Enjoying the Better Revenue Trend?",
+     "url": "https://www.fool.com/coverage/charts/2026/12/22/arista-networks-vs-axon-enterprise-which-company-is-enjoying-the-better-revenue-trend/",
      "source": "Motley Fool",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "Arista Networks Stock Just Had Its Best Week Since 2023. Time to Take Profits?",
-     "url": "https://247wallst.com/investing/2026/12/21/arista-networks-stock-just-had-its-best-week-since-2023-time-to-take-profits/",
+     "title": "Jim Cramer\u2019s Cheaper Way to Play the Cybersecurity Boom: Cisco and Arista Stock",
+     "url": "https://247wallst.com/investing/2026/12/22/jim-cramers-cheaper-way-to-play-the-cybersecurity-boom-cisco-and-arista-stock/",
      "source": "24/7 Wall St.",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "The Zacks Analyst Blog Highlights Vertiv, Arista Networks and KLA",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-vertiv-092900459.html",
-     "source": "Zacks",
-     "date": "2026-12-21"
+     "title": "What Could Derail Arista Stock?",
+     "url": "https://www.trefis.com/stock/anet/articles/637502/what-could-derail-arista-stock/2026-12-22",
+     "source": "Trefis",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -1121,38 +1078,38 @@
     "eps_growth": 82.1,
     "gross_margin": 0.63,
     "op_margin": 0.44,
-    "m1": 22.03,
-    "m3": 12.75,
-    "y1": 85.64,
-    "from_high": -0.21,
-    "vs_bench_3m": 17.91
+    "m1": 34.13,
+    "m3": 10.5,
+    "y1": 71.47,
+    "from_high": -3.02,
+    "vs_bench_3m": 15.59
    }
   },
   "V": {
    "text": [
     "Business: latest quarter sales +13%, earnings +22% vs a year ago; operating margin 66%.",
-    "Stock: +8% this month, +26% over a year, 2% below its 52-week high; ahead of the S&P 500 by 25 points over 3 months.",
+    "Stock: +9% this month, +26% over a year, 1% below its 52-week high; ahead of the S&P 500 by 27 points over 3 months.",
     "Strong results and a price near its high: business and stock are moving together."
    ],
-   "extra": "analysts' average target +6% away (38 analysts, 'strong_buy')",
+   "extra": "analysts' average target +5% away (38 analysts, 'strong_buy')",
    "news": [
     {
-     "title": "Visa (V) Remains Sole Card Network In Nine Regional Markets",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-remains-sole-card-200625423.html",
-     "source": "Simply Wall St.",
-     "date": "2026-12-21"
+     "title": "Visa Reports Holiday Sales Up 5 Percent in Early Period as Gas Prices Fall and Americans Travel Less",
+     "url": "https://firstformoney.com/visa-reports-holiday-sales-up-5-percent-in-early-period-as-gas-prices-fall-and-americans-travel-less/",
+     "source": "First for Money",
+     "date": "2026-12-22"
     },
     {
-     "title": "If Visa Stock Looks Expensive, You Need To Read This",
-     "url": "https://www.trefis.com/stock/v/articles/636893/if-visa-stock-looks-expensive-you-need-to-read-this/2026-12-21",
-     "source": "Trefis",
-     "date": "2026-12-21"
+     "title": "US holiday retail spending rose 5% as online sales picked up, Visa says",
+     "url": "https://finance.yahoo.com/markets/article/us-holiday-retail-spending-rose-5-as-online-sales-picked-up-visa-says-120100106.html",
+     "source": "Yahoo Finance",
+     "date": "2026-12-22"
     },
     {
-     "title": "Strong Report Lifted Visa (V) Higher",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/strong-report-lifted-visa-v-172314787.html",
-     "source": "Insider Monkey",
-     "date": "2026-12-21"
+     "title": "What's in the World's Shopping Cart? Visa Finds U.S. Holiday Spending Grew 5.0%",
+     "url": "https://finance.yahoo.com/economy/articles/whats-worlds-shopping-cart-visa-120000467.html",
+     "source": "Business Wire",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -1160,38 +1117,38 @@
     "eps_growth": 21.9,
     "gross_margin": 0.98,
     "op_margin": 0.66,
-    "m1": 7.56,
-    "m3": 19.72,
-    "y1": 26.02,
-    "from_high": -2.0,
-    "vs_bench_3m": 24.88
+    "m1": 9.04,
+    "m3": 21.44,
+    "y1": 26.46,
+    "from_high": -0.74,
+    "vs_bench_3m": 26.53
    }
   },
   "ABBV": {
    "text": [
     "Business: latest quarter sales +10%, earnings +2282% vs a year ago; operating margin 37%.",
-    "Stock: +1% this month, +33% over a year, 5% below its 52-week high; ahead of the S&P 500 by 14 points over 3 months.",
-    "No clear gap between the latest results and the price move."
+    "Stock: +1% this month, +31% over a year, 5% below its 52-week high; ahead of the S&P 500 by 15 points over 3 months.",
+    "Strong results and a price near its high: business and stock are moving together."
    ],
-   "extra": "analysts' average target +11% away (28 analysts, 'buy')",
+   "extra": "analysts' average target +10% away (28 analysts, 'buy')",
    "news": [
     {
-     "title": "Viking Therapeutics stock plummets as AbbVie signs deal for Chinese obesity drug",
-     "url": "https://finance.yahoo.com/markets/stocks/article/viking-therapeutics-stock-plummets-as-abbvie-signs-deal-for-chinese-obesity-drug-194239554.html",
-     "source": "Yahoo Finance",
-     "date": "2026-12-21"
+     "title": "VKTX, ABBV Stocks In Focus: Analysts Weigh Obesity Drug Deal As Drugmaker Resubmits TrenibotE To FDA",
+     "url": "https://stocktwits.com/news-articles/markets/equity/vktx-abbv-stocks-in-focus-analysts-weigh-obesity-drug-deal-as-drugmaker-resubmits-trenibot-e-to-fda/cNdhjjsRaIG",
+     "source": "Stocktwits",
+     "date": "2026-12-22"
     },
     {
-     "title": "How Obesity Drug Licensing Will Impact AbbVie (ABBV) Investors",
-     "url": "https://finance.yahoo.com/healthcare/articles/obesity-drug-licensing-impact-abbvie-181117464.html",
-     "source": "Simply Wall St.",
-     "date": "2026-12-21"
+     "title": "AbbVie to Strengthen Obesity Pipeline With Raynovent Deal",
+     "url": "https://finance.yahoo.com/healthcare/articles/abbvie-strengthen-obesity-pipeline-raynovent-145400813.html",
+     "source": "Zacks",
+     "date": "2026-12-22"
     },
     {
-     "title": "AbbVie licenses China\u2019s Raynovent obesity assets in $2.2bn deal",
-     "url": "https://www.pharmaceutical-technology.com/news/abbvie-licenses-chinas-raynovent-obesity-assets-in-2-2bn-deal/",
-     "source": "Pharmaceutical Technology",
-     "date": "2026-12-21"
+     "title": "Viking Therapeutics Crashes on AbbVie\u2019s Raynovent Deal -- Time to Buy",
+     "url": "https://www.fool.com/investing/2026/12/22/viking-therapeutics-crashes-on-abbvie-s-raynovent-deal-time-to-buy/",
+     "source": "Motley Fool",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -1199,38 +1156,26 @@
     "eps_growth": 2282.1,
     "gross_margin": 0.74,
     "op_margin": 0.37,
-    "m1": 1.41,
-    "m3": 9.09,
-    "y1": 32.91,
-    "from_high": -5.09,
-    "vs_bench_3m": 14.25
+    "m1": 1.02,
+    "m3": 9.73,
+    "y1": 31.27,
+    "from_high": -4.58,
+    "vs_bench_3m": 14.82
    }
   },
   "XOM": {
    "text": [
     "Business: latest quarter sales +33%, earnings +111% vs a year ago; operating margin 13%.",
-    "Stock: -2% this month, +38% over a year, 17% below its 52-week high; ahead of the S&P 500 by 4 points over 3 months.",
+    "Stock: -1% this month, +39% over a year, 15% below its 52-week high; ahead of the S&P 500 by 4 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +18% away (23 analysts, 'buy')",
+   "extra": "analysts' average target +16% away (23 analysts, 'buy')",
    "news": [
     {
-     "title": "Exxon Mobil Holdings (XOM) Ascends But Remains Behind Market: Some Facts to Note",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-ascends-214504966.html",
+     "title": "Will ExxonMobil's Papua LNG Project Boost Its Long-Term LNG Growth?",
+     "url": "https://finance.yahoo.com/energy/articles/exxonmobils-papua-lng-project-boost-154800643.html",
      "source": "Zacks",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "ExxonMobil Stocks Rise 1.9% After $13.85 Billion Papua LNG Gets Final Approval",
-     "url": "https://finance.yahoo.com/energy/articles/exxonmobil-stocks-rise-1-9-175606217.html",
-     "source": "GuruFocus.com",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "What Is Drawing Fresh Attention To ExxonMobil Holdings (XOM)?",
-     "url": "https://finance.yahoo.com/energy/articles/drawing-fresh-attention-exxonmobil-holdings-160857202.html",
-     "source": "Simply Wall St.",
-     "date": "2026-12-17"
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -1238,38 +1183,38 @@
     "eps_growth": 111.4,
     "gross_margin": 0.3,
     "op_margin": 0.13,
-    "m1": -1.75,
-    "m3": -0.99,
-    "y1": 37.54,
-    "from_high": -16.64,
-    "vs_bench_3m": 4.17
+    "m1": -0.94,
+    "m3": -1.09,
+    "y1": 39.41,
+    "from_high": -15.4,
+    "vs_bench_3m": 4.0
    }
   },
   "AMAT": {
    "text": [
     "Business: latest quarter sales +53%, earnings +43% vs a year ago; operating margin 33%.",
-    "Stock: -8% this month, +24% over a year, 58% below its 52-week high; behind the S&P 500 by 29 points over 3 months.",
+    "Stock: -3% this month, +16% over a year, 60% below its 52-week high; behind the S&P 500 by 33 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +73% away (35 analysts, 'strong_buy')",
+   "extra": "analysts' average target +83% away (35 analysts, 'strong_buy')",
    "news": [
     {
-     "title": "Applied Materials Stock's $9 Billion China Risk",
-     "url": "https://www.trefis.com/stock/amat/articles/636944/applied-materials-stock-at-328-china-buys-more-than-the-u-s-europe-and-japan-together/2026-12-21",
-     "source": "Trefis",
-     "date": "2026-12-21"
+     "title": "Applied Materials\u2019 (AMAT) Strategic AI Enabler Status Supports Long-Term Thesis",
+     "url": "https://finance.yahoo.com/technology/ai/articles/applied-materials-amat-strategic-ai-171355914.html",
+     "source": "Insider Monkey",
+     "date": "2026-12-22"
     },
     {
-     "title": "Applied Materials (AMAT) Stock Looks Reasonably Priced For Its Cash Flow",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-amat-stock-looks-190904919.html",
-     "source": "Simply Wall St.",
-     "date": "2026-12-21"
+     "title": "Can AMAT Capitalize on the Growing Advanced Packaging Market?",
+     "url": "https://finance.yahoo.com/technology/articles/amat-capitalize-growing-advanced-packaging-145100530.html",
+     "source": "Zacks",
+     "date": "2026-12-22"
     },
     {
-     "title": "Applied Materials Sinks 5%, Sandisk Down 1% as House Readies Vote on China Chip-Equipment Curbs",
-     "url": "https://www.tikr.com/blog/applied-materials-sinks-5-sandisk-down-1-as-house-readies-vote-on-china-chip-equipment-curbs?ref=yahoofinance&tlnk=yf-261221-rpm4v5vx",
-     "source": "TIKR",
-     "date": "2026-12-21"
+     "title": "Semiconductor Metrology Equipment Market Forecast to Grow from $7.1 Billion (2025) to $13.4 Billion by 2032, Profiling KLA, Applied Materials, ASML & Other Key ",
+     "url": "https://finance.yahoo.com/technology/articles/semiconductor-metrology-equipment-market-forecast-143600250.html",
+     "source": "GlobeNewswire",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -1277,36 +1222,36 @@
     "eps_growth": 43.3,
     "gross_margin": 0.5,
     "op_margin": 0.33,
-    "m1": -8.04,
-    "m3": -33.93,
-    "y1": 23.57,
-    "from_high": -57.75,
-    "vs_bench_3m": -28.77
+    "m1": -2.59,
+    "m3": -37.77,
+    "y1": 15.55,
+    "from_high": -60.04,
+    "vs_bench_3m": -32.68
    }
   },
   "TMO": {
    "text": [
     "Business: latest quarter sales +9%, earnings +9% vs a year ago; operating margin 19%.",
-    "Stock: +5% this month, +29% over a year, 1% below its 52-week high; ahead of the S&P 500 by 15 points over 3 months.",
+    "Stock: +8% this month, +27% over a year, 1% below its 52-week high; ahead of the S&P 500 by 13 points over 3 months.",
     "No clear gap between the latest results and the price move."
    ],
-   "extra": "analysts' average target +6% away (27 analysts, 'strong_buy')",
+   "extra": "analysts' average target +6% away (28 analysts, 'strong_buy')",
    "news": [
     {
-     "title": "Reduced Serum Cell Culture Media Market Forecast to Grow from $378.07 Million (2026) to $585.90 Million by 2032, Profiling Thermo Fisher Scientific, Lonza, Sart",
-     "url": "https://finance.yahoo.com/healthcare/articles/reduced-serum-cell-culture-media-201600339.html",
+     "title": "PEGylated Proteins Market Forecast to Grow from $2.22 Billion (2026) to $4.58 Billion by 2033, Profiling Merck KGaA, Thermo Fisher Scientific, NOF & 7 Other Key",
+     "url": "https://finance.yahoo.com/healthcare/articles/pegylated-proteins-market-forecast-grow-154400410.html",
      "source": "GlobeNewswire",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "Biological Reagents Market Forecast to Grow from $26.60 Billion (2026) to $41.23 Billion by 2032, Profiling Thermo Fisher Scientific, Merck KGaA, Danaher & 21 O",
-     "url": "https://finance.yahoo.com/healthcare/articles/biological-reagents-market-forecast-grow-201500975.html",
+     "title": "Sequencing Reagents Market Forecast to Grow from $6.3 Billion (2025) to $14.1 Billion by 2032, Profiling Illumina, Thermo Fisher Scientific, Roche & Other Key P",
+     "url": "https://finance.yahoo.com/healthcare/articles/sequencing-reagents-market-forecast-grow-143800135.html",
      "source": "GlobeNewswire",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "Transfection Reagents and Equipment Market Forecast to Grow from $1.2 Billion (2025) to $1.7 Billion by 2032, Profiling Thermo Fisher Scientific, Lonza, Bio-Rad",
-     "url": "https://finance.yahoo.com/healthcare/articles/transfection-reagents-equipment-market-forecast-151700852.html",
+     "title": "Primary Hepatocytes Market Report 2026-2033: 3D Liver Models, Organ-on-Chip Platforms and Toxicology Testing Drive Demand, Profiling Thermo Fisher Scientific, C",
+     "url": "https://finance.yahoo.com/healthcare/articles/primary-hepatocytes-market-report-2026-203200762.html",
      "source": "GlobeNewswire",
      "date": "2026-12-21"
     }
@@ -1316,38 +1261,38 @@
     "eps_growth": 8.7,
     "gross_margin": 0.41,
     "op_margin": 0.19,
-    "m1": 5.08,
-    "m3": 9.91,
-    "y1": 29.05,
-    "from_high": -0.52,
-    "vs_bench_3m": 15.07
+    "m1": 7.53,
+    "m3": 8.21,
+    "y1": 27.14,
+    "from_high": -1.05,
+    "vs_bench_3m": 13.3
    }
   },
   "ASML": {
    "text": [
     "Business: latest quarter sales +55%, earnings +136% vs a year ago; operating margin 39%.",
-    "Stock: +3% this month, +35% over a year, 30% below its 52-week high; behind the S&P 500 by 15 points over 3 months.",
+    "Stock: +6% this month, +28% over a year, 33% below its 52-week high; behind the S&P 500 by 18 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "Next earnings: Jan 27; analysts' average target +41% away (16 analysts, 'strong_buy')",
+   "extra": "Next earnings: Jan 27; analysts' average target +47% away (16 analysts, 'strong_buy')",
    "news": [
     {
-     "title": "ASML Stock Falls 2.7% as House Weighs Curbs on Its China DUV Sales",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/asml-stock-falls-2-7-192611802.html",
-     "source": "GuruFocus.com",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Lithography Metrology Equipment - Global Strategic Business Report 2026-2032: Capitalize on a $2.8 Billion Market with ASML, KLA, Applied Materials, and Hitachi",
-     "url": "https://finance.yahoo.com/technology/articles/lithography-metrology-equipment-global-strategic-172300156.html",
-     "source": "GlobeNewswire",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Wall Street Just Cut ASML\u2019s Target But I\u2019m Buying at $1,400 Because They\u2019re Missing the 58% Upside Call Still Buried Inside",
-     "url": "https://247wallst.com/investing/2026/12/21/wall-street-just-cut-asmls-target-but-im-buying-at-1400-because-theyre-missing-the-58-upside-call-still-buried-inside/",
+     "title": "Congress Just Put $4.8 Billion of ASML\u2019s Annual Revenue at Risk. The Long-Term Damage Could Be Even Worse.",
+     "url": "https://247wallst.com/investing/2026/12/22/congress-just-put-4-8-billion-of-asmls-annual-revenue-at-risk-the-long-term-damage-could-be-even-worse/",
      "source": "24/7 Wall St.",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Senate Passes \u201cthe Most Sweeping Export Control Legislation in History.\u201d ASML\u2019s China Sales Face a House Vote Today",
+     "url": "https://www.tikr.com/blog/senate-passes-the-most-sweeping-export-control-legislation-in-history-asmls-china-sales-face-a-house-vote-today?ref=yahoofinance&tlnk=yf-261222-vq6g757w",
+     "source": "TIKR",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Semiconductor Metrology Equipment Market Forecast to Grow from $7.1 Billion (2025) to $13.4 Billion by 2032, Profiling KLA, Applied Materials, ASML & Other Key ",
+     "url": "https://finance.yahoo.com/technology/articles/semiconductor-metrology-equipment-market-forecast-143600250.html",
+     "source": "GlobeNewswire",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -1355,38 +1300,38 @@
     "eps_growth": 135.9,
     "gross_margin": 0.54,
     "op_margin": 0.39,
-    "m1": 2.72,
-    "m3": -20.2,
-    "y1": 35.25,
-    "from_high": -30.16,
-    "vs_bench_3m": -15.03
+    "m1": 5.71,
+    "m3": -23.18,
+    "y1": 27.52,
+    "from_high": -32.9,
+    "vs_bench_3m": -18.09
    }
   },
   "ARM": {
    "text": [
     "Business: latest quarter sales +27%, earnings -46% vs a year ago; operating margin 17%.",
-    "Stock: +10% this month, +71% over a year, 57% below its 52-week high; behind the S&P 500 by 36 points over 3 months.",
+    "Stock: +23% this month, +64% over a year, 59% below its 52-week high; behind the S&P 500 by 39 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "Next earnings: Feb 3; analysts' average target +36% away (40 analysts, 'buy')",
+   "extra": "Next earnings: Feb 3; analysts' average target +42% away (40 analysts, 'buy')",
    "news": [
     {
-     "title": "SoftBank Stock Jumps 6.9% as Arm's Rally Lifts a $180 Billion Stake",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-stock-jumps-6-9-192632392.html",
-     "source": "GuruFocus.com",
-     "date": "2026-12-21"
+     "title": "AI Royalties Growth Could Reshape The Case For Arm Stock",
+     "url": "https://finance.yahoo.com/technology/ai/articles/ai-royalties-growth-could-reshape-170851517.html",
+     "source": "Simply Wall St.",
+     "date": "2026-12-22"
     },
     {
-     "title": "ARM Holdings Has More Than Halved Over Half a Year: Barclays Says 70% Returns Within Reach",
-     "url": "https://247wallst.com/investing/2026/12/21/arm-holdings-has-more-than-halved-over-half-a-year-barclays-says-70-returns-within-reach/",
+     "title": "Arm Holdings Is Building Toward Its Next Big Stock Market Moment",
+     "url": "https://247wallst.com/investing/2026/12/22/arm-holdings-is-building-toward-its-next-big-stock-market-moment/",
      "source": "24/7 Wall St.",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "Market Chatter: HSBC to Merge Hang Seng Investment Arm Into Fund Business",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-hsbc-merge-hang-111004234.html",
-     "source": "MT Newswires",
-     "date": "2026-12-21"
+     "title": "Toshiba Starts Mass Production of TXZ+\u2122 Family Entry-Class M4V Group, Standard Microcontrollers with Arm\u00ae Cortex\u00ae\u2011M4 Core for System Control Applications",
+     "url": "https://finance.yahoo.com/technology/articles/toshiba-starts-mass-production-txz-020000034.html",
+     "source": "Business Wire",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -1394,38 +1339,38 @@
     "eps_growth": -45.5,
     "gross_margin": 0.97,
     "op_margin": 0.17,
-    "m1": 9.84,
-    "m3": -41.6,
-    "y1": 71.44,
-    "from_high": -57.01,
-    "vs_bench_3m": -36.43
+    "m1": 22.95,
+    "m3": -43.73,
+    "y1": 64.11,
+    "from_high": -58.66,
+    "vs_bench_3m": -38.64
    }
   },
   "KLAC": {
    "text": [
     "Business: latest quarter sales +29%, earnings +39% vs a year ago; operating margin 43%.",
-    "Stock: +2% this month, +19% over a year, 53% below its 52-week high; behind the S&P 500 by 18 points over 3 months.",
+    "Stock: +8% this month, +10% over a year, 55% below its 52-week high; behind the S&P 500 by 22 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +43% away (26 analysts, 'buy')",
+   "extra": "analysts' average target +52% away (26 analysts, 'buy')",
    "news": [
     {
-     "title": "KLA Sinks 6% as Senate Passes China Chip Export Bill: Schumer Calls It \u201cA Giant Stop Sign\u201d",
-     "url": "https://www.tikr.com/blog/kla-sinks-6-as-senate-passes-china-chip-export-bill-schumer-calls-it-a-giant-stop-sign?ref=yahoofinance&tlnk=yf-261221-qhrcc37g",
-     "source": "TIKR",
-     "date": "2026-12-21"
+     "title": "KLA Corporation (KLAC) Fell Despite Reporting Strong Results",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/kla-corporation-klac-fell-despite-171130226.html",
+     "source": "Insider Monkey",
+     "date": "2026-12-22"
     },
     {
-     "title": "The Zacks Analyst Blog Highlights Vertiv, Arista Networks and KLA",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-vertiv-092900459.html",
+     "title": "Can Advanced Packaging Demand Drive KLAC's Next Growth Phase?",
+     "url": "https://finance.yahoo.com/technology/articles/advanced-packaging-demand-drive-klacs-141700268.html",
      "source": "Zacks",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "KLA (KLAC) Stock In Focus As $133 Billion Texas Fab Plan Lifts Demand Outlook",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/kla-klac-stock-focus-133-181101379.html",
+     "title": "Is KLA (KLAC) Still Undervalued On Its New Board Appointment?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/kla-klac-still-undervalued-board-220627776.html",
      "source": "Simply Wall St.",
-     "date": "2026-12-17"
+     "date": "2026-12-21"
     }
    ],
    "data": {
@@ -1433,38 +1378,38 @@
     "eps_growth": 38.8,
     "gross_margin": 0.61,
     "op_margin": 0.43,
-    "m1": 2.3,
-    "m3": -23.03,
-    "y1": 19.02,
-    "from_high": -52.79,
-    "vs_bench_3m": -17.87
+    "m1": 7.54,
+    "m3": -27.26,
+    "y1": 10.1,
+    "from_high": -55.49,
+    "vs_bench_3m": -22.17
    }
   },
   "BNY": {
    "text": [
     "Business: latest quarter sales +12%, earnings +24% vs a year ago; operating margin 38%.",
-    "Stock: -4% this month, +24% over a year, 15% below its 52-week high; behind the S&P 500 by 1 points over 3 months.",
+    "Stock: -1% this month, +23% over a year, 15% below its 52-week high; behind the S&P 500 by 1 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
    "extra": "Next earnings: Jan 15; analysts' average target +17% away (15 analysts, 'buy')",
    "news": [
     {
+     "title": "BNY, Coinbase Join Bitmine Alliance to Ready Ethereum Validators for Quantum-Safe Keys",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bny-coinbase-join-bitmine-alliance-170019468.html",
+     "source": "Unchained",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Bitmine Forms Post-Quantum Alliance with Coinbase, BNY",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-forms-post-quantum-alliance-163700786.html",
+     "source": "CryptoProwl",
+     "date": "2026-12-22"
+    },
+    {
      "title": "Northern Trust Is Down Nearly 13% in a Month and These 3 Custody Banks Keep Growing Their Dividends",
      "url": "https://247wallst.com/investing/2026/12/17/northern-trust-is-down-nearly-13-in-a-month-and-these-3-custody-banks-keep-growing-their-dividends/",
      "source": "24/7 Wall St.",
      "date": "2026-12-17"
-    },
-    {
-     "title": "Should BNY Mellon US Mid Cap Core Equity ETF (BKMC) Be on Your Investing Radar?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bny-mellon-us-mid-cap-102002199.html",
-     "source": "Zacks",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "Does AI Compliance Push Change The Bull Case For Bank of New York Mellon Corporation (BNY)?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/does-ai-compliance-push-change-232240958.html",
-     "source": "Simply Wall St.",
-     "date": "2026-12-16"
     }
    ],
    "data": {
@@ -1472,20 +1417,20 @@
     "eps_growth": 24.5,
     "gross_margin": 0.0,
     "op_margin": 0.38,
-    "m1": -3.52,
-    "m3": -6.55,
-    "y1": 24.25,
-    "from_high": -15.38,
-    "vs_bench_3m": -1.38
+    "m1": -1.05,
+    "m3": -6.11,
+    "y1": 22.78,
+    "from_high": -15.36,
+    "vs_bench_3m": -1.03
    }
   },
   "TER": {
    "text": [
     "Business: latest quarter sales +70%, earnings +189% vs a year ago; operating margin 33%.",
-    "Stock: +6% this month, +26% over a year, 51% below its 52-week high; behind the S&P 500 by 34 points over 3 months.",
+    "Stock: +9% this month, +14% over a year, 54% below its 52-week high; behind the S&P 500 by 38 points over 3 months.",
     "The latest results were strong, so the drop from the high isn't explained by the last report: it's coming from outlook, valuation or the wider market."
    ],
-   "extra": "analysts' average target +57% away (16 analysts, 'buy')",
+   "extra": "analysts' average target +69% away (16 analysts, 'buy')",
    "news": [
     {
      "title": "Teradyne (TER) Shares Just Jumped, So What Is Driving Attention Now?",
@@ -1511,20 +1456,20 @@
     "eps_growth": 189.3,
     "gross_margin": 0.59,
     "op_margin": 0.33,
-    "m1": 5.78,
-    "m3": -39.66,
-    "y1": 26.47,
-    "from_high": -50.67,
-    "vs_bench_3m": -34.49
+    "m1": 8.69,
+    "m3": -42.8,
+    "y1": 14.17,
+    "from_high": -54.36,
+    "vs_bench_3m": -37.71
    }
   },
   "GRMN": {
    "text": [
     "Business: latest quarter sales +12%, earnings +35% vs a year ago; operating margin 28%.",
-    "Stock: +3% this month, +40% over a year, 11% below its 52-week high; ahead of the S&P 500 by 3 points over 3 months.",
+    "Stock: +4% this month, +39% over a year, 11% below its 52-week high; ahead of the S&P 500 by 2 points over 3 months.",
     "No clear gap between the latest results and the price move."
    ],
-   "extra": "analysts' average target +8% away (8 analysts, 'buy')",
+   "extra": "analysts' average target +9% away (8 analysts, 'buy')",
    "news": [
     {
      "title": "Garmin Insider Sold Shares Worth $1,449,902, According to a Recent SEC Filing",
@@ -1550,38 +1495,38 @@
     "eps_growth": 34.6,
     "gross_margin": 0.6,
     "op_margin": 0.28,
-    "m1": 2.55,
-    "m3": -2.09,
-    "y1": 39.52,
-    "from_high": -10.97,
-    "vs_bench_3m": 3.07
+    "m1": 3.62,
+    "m3": -3.42,
+    "y1": 39.44,
+    "from_high": -11.28,
+    "vs_bench_3m": 1.67
    }
   },
   "INCY": {
    "text": [
     "Business: latest quarter sales +14% vs a year ago; operating margin 32%.",
-    "Stock: +1% this month, +21% over a year, 12% below its 52-week high; behind the S&P 500 by 2 points over 3 months.",
+    "Stock: +1% this month, +12% over a year, 13% below its 52-week high; behind the S&P 500 by 2 points over 3 months.",
     "No clear gap between the latest results and the price move."
    ],
-   "extra": "analysts' average target +15% away (25 analysts, 'buy')",
+   "extra": "analysts' average target +17% away (25 analysts, 'buy')",
    "news": [
     {
-     "title": "Incyte's Latarcibart Shows Sustained Bleeding Reduction in VWD, BofA Says",
-     "url": "https://finance.yahoo.com/healthcare/articles/incyte-apos-latarcibart-shows-sustained-161125607.html",
-     "source": "MT Newswires",
-     "date": "2026-12-16"
+     "title": "INCY Posts Mixed Phase III Hidradenitis Suppurativa Data for Opzelura",
+     "url": "https://finance.yahoo.com/healthcare/articles/incy-posts-mixed-phase-iii-144600736.html",
+     "source": "Zacks",
+     "date": "2026-12-22"
     },
     {
-     "title": "BofA Securities Adjusts Price Target on Incyte to $169 From $168, Maintains Buy Rating",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-price-target-140035803.html",
-     "source": "MT Newswires",
-     "date": "2026-12-16"
+     "title": "Incyte to Present at Upcoming Investor Conference",
+     "url": "https://finance.yahoo.com/healthcare/articles/incyte-present-upcoming-investor-conference-130000599.html",
+     "source": "Business Wire",
+     "date": "2026-12-22"
     },
     {
-     "title": "Did Phase 1 Blood Cancer Data Just Shift Incyte (INCY) Investment Narrative?",
-     "url": "https://finance.yahoo.com/healthcare/articles/did-phase-1-blood-cancer-031305514.html",
-     "source": "Simply Wall St.",
-     "date": "2026-12-16"
+     "title": "Canaccord Genuity Adjusts Price Target on Incyte to $151 From $152",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/canaccord-genuity-adjusts-price-target-105457080.html",
+     "source": "MT Newswires",
+     "date": "2026-12-22"
     }
    ],
    "data": {
@@ -1589,20 +1534,20 @@
     "eps_growth": null,
     "gross_margin": 0.56,
     "op_margin": 0.32,
-    "m1": 1.23,
-    "m3": -7.59,
-    "y1": 20.54,
-    "from_high": -11.54,
-    "vs_bench_3m": -2.42
+    "m1": 0.71,
+    "m3": -7.38,
+    "y1": 12.42,
+    "from_high": -12.94,
+    "vs_bench_3m": -2.29
    }
   },
   "SWKS": {
    "text": [
     "Business: latest quarter sales -5%, earnings -84% vs a year ago; operating margin 11%.",
-    "Stock: -0% this month, +24% over a year, 16% below its 52-week high; behind the S&P 500 by 8 points over 3 months.",
+    "Stock: +7% this month, +24% over a year, 15% below its 52-week high; behind the S&P 500 by 9 points over 3 months.",
     "Results and price are both weakening: the drop lines up with slowing business."
    ],
-   "extra": "analysts' average target +2% away (18 analysts, 'hold')",
+   "extra": "analysts' average target +1% away (18 analysts, 'hold')",
    "news": [
     {
      "title": "3 Things Investors Should Know About Skyworks' Earnings Call",
@@ -1628,74 +1573,80 @@
     "eps_growth": -84.1,
     "gross_margin": 0.41,
     "op_margin": 0.11,
-    "m1": -0.31,
-    "m3": -12.83,
-    "y1": 24.13,
-    "from_high": -15.89,
-    "vs_bench_3m": -7.67
+    "m1": 6.66,
+    "m3": -13.8,
+    "y1": 24.41,
+    "from_high": -15.45,
+    "vs_bench_3m": -8.71
    }
   },
   "BTC-USD": {
    "text": [
-    "Price: -25% this month, -40% over a year, 49% below its 52-week high.",
+    "Price: -25% this month, -39% over a year, 49% below its 52-week high.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
    "news": [
     {
-     "title": "Justin Sun ate a $6.2 million banana, but his Bitcoin gift was pricier",
-     "url": "https://www.thestreet.com/crypto/markets/justin-sun-ate-a-6-2-million-banana-but-his-bitcoin-gift-was-pricier",
+     "title": "Jim Cramer makes surprising call on a Bitcoin miner with barely any Bitcoin",
+     "url": "https://www.thestreet.com/crypto/jim-cramer/jim-cramer-makes-surprising-call-on-a-bitcoin-miner-with-barely-any-bitcoin",
      "source": "TheStreet",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "BitGo Plans Bitcoin Security Upgrades to Address Quantum Computing Threats in 2027",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitgo-plans-bitcoin-security-upgrades-180823606.html",
-     "source": "MT Newswires",
-     "date": "2026-12-21"
+     "title": "How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years?",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/22/how-often-has-bitcoin-outperformed-the-sp-500-over-5-years/",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-22"
     },
     {
-     "title": "Strategy Adds 1,500 BTC, Spends Nearly Five Times as Much Buying Back STRC",
-     "url": "https://unchainedcrypto.com/strategy-adds-1500-btc-spends-nearly-five-times-as-much-buying-back-strc/",
-     "source": "Unchained",
-     "date": "2026-12-21"
+     "title": "Before the bell: Did Bitcoin take a Christmas break?",
+     "url": "https://www.thestreet.com/crypto/markets/before-the-bell-did-bitcoin-take-a-christmas-break",
+     "source": "TheStreet",
+     "date": "2026-12-22"
     }
    ]
   },
   "ETH-USD": {
    "text": [
-    "Price: -11% this month, -38% over a year, 48% below its 52-week high; ahead of Bitcoin by 7 points over 3 months.",
+    "Price: -12% this month, -37% over a year, 48% below its 52-week high; ahead of Bitcoin by 5 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
    "news": [
     {
-     "title": "Bitmine Crosses 5% of ETH Supply as Price Gains Outpace Its Weekly Buying",
-     "url": "https://unchainedcrypto.com/bitmine-crosses-5-of-eth-supply-as-price-gains-outpace-its-weekly-buying/",
+     "title": "BNY, Coinbase Join Bitmine Alliance to Ready Ethereum Validators for Quantum-Safe Keys",
+     "url": "https://unchainedcrypto.com/bny-coinbase-join-bitmine-alliance-to-ready-ethereum-validators-for-quantum-safe-keys/",
      "source": "Unchained",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "Ethereum ETFs post $47.8M weekly inflow, but ETH slips 6% from Saturday\u2019s high",
-     "url": "https://www.coinspeaker.com/ethereum-etfs-47-8m-weekly-inflow-eth-two-week-high/",
-     "source": "Coinspeaker",
-     "date": "2026-12-21"
+     "title": "Tom Lee ends Bitmine's ETH buying spree after $11B loss",
+     "url": "http://videos.coindesk.com/previews/xGhWfxuA",
+     "source": "CoinDesk",
+     "date": "2026-12-22"
     },
     {
-     "title": "Bitmine Hits \u2018Alchemy Of 5%\u2019 Goal: Tom Lee Claims BMNR Plays \u2018An Important Leadership Role\u2019 In Ethereum",
-     "url": "https://stocktwits.com/news-articles/markets/equity/bitmine-hits-alchemy-of-5-goal-tom-lee-claims-bmnr-plays-an-important-leadership-role-in-ethereum/cNdQfr9RaEP",
-     "source": "Stocktwits",
-     "date": "2026-12-21"
+     "title": "Tom Lee Reiterates That Bitmine Is Done Buying Ethereum",
+     "url": "https://www.cryptoprowl.com/releases/tom-lee-reiterates-that-bitmine-is-done-buying-ethereum-8498",
+     "source": "CryptoProwl",
+     "date": "2026-12-22"
     }
    ]
   },
   "SOL-USD": {
    "text": [
-    "Price: -21% this month, -34% over a year, 54% below its 52-week high; behind Bitcoin by 0 points over 3 months.",
+    "Price: -21% this month, -32% over a year, 54% below its 52-week high; behind Bitcoin by 1 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
    "news": [
+    {
+     "title": "Solana speeds up quantum-safety timeline to February 2027",
+     "url": "https://www.thestreet.com/crypto/innovation/solana-speeds-up-quantum-safety-timeline-to-february-2027",
+     "source": "TheStreet",
+     "date": "2026-12-21"
+    },
     {
      "title": "Forward Industries confirms $548M loss in audited 10-K as Solana treasury halves",
      "url": "https://cryptonews.com/news/forward-industries-548m-loss-solana-treasury/",
@@ -1707,18 +1658,12 @@
      "url": "https://www.fool.com/investing/2026/12/18/is-solana-ahead-in-the-quantum-race-its-co-founder-just-shared-a-timeline/",
      "source": "Motley Fool",
      "date": "2026-12-18"
-    },
-    {
-     "title": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low",
-     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/18/gemini-predicts-solana-cardano-and-stellar-prices-if-bitcoin-hits-its-2022-low/",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-18"
     }
    ]
   },
   "LINK-USD": {
    "text": [
-    "Price: -17% this month, -19% over a year, 52% below its 52-week high; ahead of Bitcoin by 9 points over 3 months.",
+    "Price: -16% this month, -17% over a year, 52% below its 52-week high; ahead of Bitcoin by 6 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
@@ -1745,7 +1690,7 @@
   },
   "AVAX-USD": {
    "text": [
-    "Price: -13% this month, -41% over a year, 52% below its 52-week high; ahead of Bitcoin by 5 points over 3 months.",
+    "Price: -15% this month, -41% over a year, 54% below its 52-week high; ahead of Bitcoin by 3 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
@@ -1753,7 +1698,7 @@
   },
   "JUP-USD": {
    "text": [
-    "Price: -13% this month, -51% over a year, 100% below its 52-week high; behind Bitcoin by 2 points over 3 months.",
+    "Price: -15% this month, -53% over a year, 100% below its 52-week high; behind Bitcoin by 3 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
@@ -1785,7 +1730,7 @@
   },
   "RAY-USD": {
    "text": [
-    "Price: -11% this month, +82% over a year, 53% below its 52-week high; ahead of Bitcoin by 9 points over 3 months.",
+    "Price: -11% this month, +83% over a year, 54% below its 52-week high; ahead of Bitcoin by 5 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
@@ -1800,7 +1745,7 @@
   },
   "RENDER-USD": {
    "text": [
-    "Price: -23% this month, -48% over a year, 59% below its 52-week high; ahead of Bitcoin by 1 points over 3 months.",
+    "Price: -25% this month, -47% over a year, 60% below its 52-week high; behind Bitcoin by 2 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
@@ -1821,7 +1766,7 @@
   },
   "MET-USD": {
    "text": [
-    "Price: -9% this month, -55% over a year, 73% below its 52-week high; ahead of Bitcoin by 6 points over 3 months.",
+    "Price: -12% this month, -55% over a year, 73% below its 52-week high; ahead of Bitcoin by 6 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
@@ -1834,55 +1779,55 @@
   },
   "XRP-USD": {
    "text": [
-    "Price: -21% this month, -46% over a year, 56% below its 52-week high; ahead of Bitcoin by 3 points over 3 months.",
+    "Price: -22% this month, -46% over a year, 56% below its 52-week high; ahead of Bitcoin by 1 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
    "news": [
     {
-     "title": "Could 100,000 Dogecoin or 20,000 XRP Still Turn Into Life-Changing Money?",
-     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/21/could-100000-dogecoin-or-20000-xrp-still-turn-into-life-changing-money/",
+     "title": "Could a $100,000 XRP Portfolio Generate Meaningful Long-Term Income?",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/22/could-a-100000-xrp-portfolio-generate-meaningful-long-term-income/",
      "source": "24/7 Wall St.",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "Two Years After Trump\u2019s Election, Bitcoin Is Down 35% While XRP Is Up 47%.",
-     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/21/two-years-after-trumps-election-bitcoin-is-down-35-while-xrp-is-up-47/",
+     "title": "What Could Prevent XRP From Ever Reaching Another All-Time High? We Asked Claude AI",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/22/what-could-prevent-xrp-from-ever-reaching-another-all-time-high-we-asked-claude-ai/",
      "source": "24/7 Wall St.",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
-     "title": "XRP Has Fallen in the Final 11 Days of the Year for 8 Straight Years. Will 2026 Break the Streak?",
-     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/21/xrp-has-fallen-in-the-final-11-days-of-the-year-for-8-straight-years-will-2026-break-the-streak/",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-21"
+     "title": "XRP Bulls Face $47M Christmas Showdown as 99.6% of Calls Sit Out of the Money",
+     "url": "https://www.ccn.com/news/crypto/xrp-bulls-face-47m-christmas-showdown-calls-out-money/",
+     "source": "CCN",
+     "date": "2026-12-22"
     }
    ]
   },
   "NEAR-USD": {
    "text": [
-    "Price: -31% this month, +52% over a year, 64% below its 52-week high; behind Bitcoin by 11 points over 3 months.",
+    "Price: -35% this month, +50% over a year, 66% below its 52-week high; behind Bitcoin by 13 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
    "news": [
     {
-     "title": "Tesla Stock Is Back Near $400. Can Its Self-Driving Push Keep the Rally Alive?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-back-near-400-183220274.html",
-     "source": "GuruFocus.com",
-     "date": "2026-12-21"
+     "title": "Noxilizer Highlights Advantages of Near-Ambient NO\u2082 Sterilization as New ISO 11040-8:2026 Standard Raises the Bar for Prefilled Syringes",
+     "url": "https://finance.yahoo.com/healthcare/articles/noxilizer-highlights-advantages-near-ambient-170700615.html",
+     "source": "PR Newswire",
+     "date": "2026-12-22"
     },
     {
-     "title": "Tesla Is Back Near $400 After a 14% Run. Is the Rally Real?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-back-near-400-14-174719893.html",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-21"
+     "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/leverage-not-left-market-bitcoin-151813849.html",
+     "source": "decrypt",
+     "date": "2026-12-22"
     },
     {
-     "title": "Hims & Hers Near a 2-Year Low\u2014Can New Treatments Revive the Stock?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/hims-hers-near-2-low-170500687.html",
-     "source": "MarketBeat",
-     "date": "2026-12-21"
+     "title": "Viridian Metals Expands Near-Surface Mineralization at Kraken Project",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/viridian-metals-expands-near-surface-150909312.html",
+     "source": "MT Newswires",
+     "date": "2026-12-22"
     }
    ]
   },
@@ -1898,7 +1843,7 @@
   },
   "ADA-USD": {
    "text": [
-    "Price: -15% this month, -50% over a year, 57% below its 52-week high; ahead of Bitcoin by 3 points over 3 months.",
+    "Price: -18% this month, -49% over a year, 58% below its 52-week high; ahead of Bitcoin by 0 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
@@ -1919,7 +1864,7 @@
   },
   "DOGE-USD": {
    "text": [
-    "Price: -20% this month, -50% over a year, 60% below its 52-week high; ahead of Bitcoin by 5 points over 3 months.",
+    "Price: -19% this month, -49% over a year, 60% below its 52-week high; ahead of Bitcoin by 4 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
@@ -1946,7 +1891,7 @@
   },
   "LTC-USD": {
    "text": [
-    "Price: -5% this month, -24% over a year, 45% below its 52-week high; ahead of Bitcoin by 15 points over 3 months.",
+    "Price: -4% this month, -24% over a year, 45% below its 52-week high; ahead of Bitcoin by 13 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
@@ -1972,11 +1917,17 @@
   },
   "XLM-USD": {
    "text": [
-    "Price: -10% this month, -29% over a year, 62% below its 52-week high; ahead of Bitcoin by 8 points over 3 months.",
+    "Price: -11% this month, -29% over a year, 63% below its 52-week high; ahead of Bitcoin by 6 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
    "news": [
+    {
+     "title": "Top 3 BlackRock Mutual Funds for Stellar Returns",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-blackrock-mutual-funds-095900090.html",
+     "source": "Zacks",
+     "date": "2026-12-22"
+    },
     {
      "title": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027?",
      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/20/xrp-stellar-and-chainlink-have-new-financial-market-catalysts-which-could-gain-the-most-in-2027/",
@@ -1988,18 +1939,12 @@
      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/19/prediction-could-stellar-xlm-reach-10-before-xrp-ripple/",
      "source": "24/7 Wall St.",
      "date": "2026-12-19"
-    },
-    {
-     "title": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low",
-     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/18/gemini-predicts-solana-cardano-and-stellar-prices-if-bitcoin-hits-its-2022-low/",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-18"
     }
    ]
   },
   "ONDO-USD": {
    "text": [
-    "Price: -44% this month, -39% over a year, 74% below its 52-week high; behind Bitcoin by 18 points over 3 months.",
+    "Price: -47% this month, -41% over a year, 75% below its 52-week high; behind Bitcoin by 21 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
@@ -2026,7 +1971,7 @@
   },
   "KMNO-USD": {
    "text": [
-    "Price: -32% this month, -24% over a year, 69% below its 52-week high; behind Bitcoin by 15 points over 3 months.",
+    "Price: -35% this month, -25% over a year, 71% below its 52-week high; behind Bitcoin by 16 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
@@ -2034,7 +1979,7 @@
   },
   "PYTH-USD": {
    "text": [
-    "Price: -14% this month, -9% over a year, 60% below its 52-week high; ahead of Bitcoin by 0 points over 3 months.",
+    "Price: -21% this month, -9% over a year, 61% below its 52-week high; behind Bitcoin by 5 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
@@ -2047,7 +1992,7 @@
   },
   "ENA-USD": {
    "text": [
-    "Price: +16% this month, +19% over a year, 59% below its 52-week high; ahead of Bitcoin by 9 points over 3 months.",
+    "Price: +9% this month, +20% over a year, 61% below its 52-week high; ahead of Bitcoin by 5 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
@@ -2079,11 +2024,17 @@
   },
   "SEI-USD": {
    "text": [
-    "Price: -21% this month, -48% over a year, 66% below its 52-week high; behind Bitcoin by 6 points over 3 months.",
+    "Price: -19% this month, -46% over a year, 66% below its 52-week high; behind Bitcoin by 6 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
    "news": [
+    {
+     "title": "Wall Street Analysts Think Solaris Energy Infrastructure, Inc. (SEI) Could Surge 39.37%: Read This Before Placing a Bet",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-solaris-135503204.html",
+     "source": "Zacks",
+     "date": "2026-12-22"
+    },
     {
      "title": "SEI Names Zach Womack Head of Private Banking, North America",
      "url": "https://finance.yahoo.com/markets/stocks/articles/sei-names-zach-womack-head-140000948.html",
@@ -2095,18 +2046,12 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/etf-platform-win-might-change-031922580.html",
      "source": "Simply Wall St.",
      "date": "2026-12-19"
-    },
-    {
-     "title": "Solaris Energy Infrastructure (SEI) Stock Could Trade At A 44% Discount To Fair Value",
-     "url": "https://finance.yahoo.com/energy/articles/solaris-energy-infrastructure-sei-stock-051337080.html",
-     "source": "Simply Wall St.",
-     "date": "2026-12-18"
     }
    ]
   },
   "MON-USD": {
    "text": [
-    "Price: -17% this month, -79% over a year, 80% below its 52-week high; behind Bitcoin by 19 points over 3 months.",
+    "Price: -13% this month, -78% over a year, 80% below its 52-week high; behind Bitcoin by 20 points over 3 months.",
     "Coins have no sales or earnings to compare; the headlines below are the best guide to what's moving it."
    ],
    "extra": "",
@@ -2114,50 +2059,50 @@
   }
  },
  "news_debug": [
-  "NVDA: 30 raw, 14 kept (word NVIDIA)",
-  "AMD: 30 raw, 3 kept (word Advanced)",
-  "AVGO: 30 raw, 6 kept (word Broadcom)",
-  "PLTR: 30 raw, 15 kept (word Palantir)",
+  "NVDA: 29 raw, 13 kept (word NVIDIA)",
+  "AMD: 29 raw, 7 kept (word Advanced)",
+  "AVGO: 29 raw, 5 kept (word Broadcom)",
+  "PLTR: 30 raw, 13 kept (word Palantir)",
   "TSLA: 27 raw, 9 kept (word Tesla)",
-  "MRVL: 30 raw, 12 kept (word Marvell)",
-  "MU: 28 raw, 9 kept (word Micron)",
-  "GOOGL: 30 raw, 4 kept (word Alphabet)",
-  "AAPL: 30 raw, 7 kept (word Apple)",
-  "MSFT: 30 raw, 6 kept (word Microsoft)",
-  "META: 27 raw, 5 kept (word Meta)",
-  "QQQ: 30 raw, 3 kept (word Invesco)",
-  "SPY: 30 raw, 3 kept (word State)",
-  "TSM: 30 raw, 4 kept (word Taiwan)",
-  "CRDO: 30 raw, 11 kept (word Credo)",
-  "ALAB: 29 raw, 12 kept (word Astera)",
-  "LITE: 30 raw, 4 kept (word Lumentum)",
-  "DELL: 29 raw, 6 kept (word Dell)",
-  "BE: 30 raw, 13 kept (word Bloom)",
+  "MRVL: 30 raw, 14 kept (word Marvell)",
+  "MU: 30 raw, 8 kept (word Micron)",
+  "GOOGL: 27 raw, 2 kept (word Alphabet)",
+  "AAPL: 30 raw, 5 kept (word Apple)",
+  "MSFT: 30 raw, 5 kept (word Microsoft)",
+  "META: 29 raw, 7 kept (word Meta)",
+  "QQQ: 30 raw, 2 kept (word Invesco)",
+  "SPY: 30 raw, 0 kept (word State)",
+  "TSM: 30 raw, 1 kept (word Taiwan)",
+  "CRDO: 30 raw, 9 kept (word Credo)",
+  "ALAB: 29 raw, 9 kept (word Astera)",
+  "LITE: 30 raw, 8 kept (word Lumentum)",
+  "DELL: 27 raw, 11 kept (word Dell)",
+  "BE: 30 raw, 12 kept (word Bloom)",
   "LLY: 30 raw, 9 kept (word Eli)",
-  "HOOD: 29 raw, 12 kept (word Robinhood)",
-  "SPCX: 29 raw, 12 kept (word Space)",
-  "PANW: 30 raw, 7 kept (word Palo)",
-  "INTC: 30 raw, 7 kept (word Intel)",
-  "NOW: 29 raw, 4 kept (word ServiceNow)",
-  "CSCO: 29 raw, 10 kept (word Cisco)",
-  "CRM: 30 raw, 9 kept (word Salesforce)",
-  "TXN: 30 raw, 7 kept (word Texas)",
+  "HOOD: 29 raw, 15 kept (word Robinhood)",
+  "SPCX: 28 raw, 18 kept (word Space)",
+  "PANW: 30 raw, 10 kept (word Palo)",
+  "INTC: 28 raw, 8 kept (word Intel)",
+  "NOW: 30 raw, 6 kept (word ServiceNow)",
+  "CSCO: 30 raw, 10 kept (word Cisco)",
+  "CRM: 30 raw, 10 kept (word Salesforce)",
+  "TXN: 30 raw, 5 kept (word Texas)",
   "ANET: 30 raw, 11 kept (word Arista)",
   "V: 30 raw, 12 kept (word Visa)",
   "ABBV: 30 raw, 15 kept (word AbbVie)",
-  "XOM: 30 raw, 3 kept (word ExxonMobil)",
-  "AMAT: 30 raw, 7 kept (word Applied)",
-  "TMO: 30 raw, 23 kept (word Thermo)",
-  "ASML: 30 raw, 9 kept (word ASML)",
-  "ARM: 30 raw, 16 kept (word Arm)",
-  "KLAC: 30 raw, 7 kept (word KLA)",
-  "BNY: 30 raw, 8 kept (word Bank)",
-  "TER: 30 raw, 11 kept (word Teradyne)",
-  "GRMN: 30 raw, 11 kept (word Garmin)",
-  "INCY: 30 raw, 15 kept (word Incyte)",
+  "XOM: 30 raw, 1 kept (word ExxonMobil)",
+  "AMAT: 30 raw, 11 kept (word Applied)",
+  "TMO: 30 raw, 24 kept (word Thermo)",
+  "ASML: 29 raw, 9 kept (word ASML)",
+  "ARM: 30 raw, 15 kept (word Arm)",
+  "KLAC: 30 raw, 5 kept (word KLA)",
+  "BNY: 30 raw, 10 kept (word Bank)",
+  "TER: 30 raw, 10 kept (word Teradyne)",
+  "GRMN: 30 raw, 10 kept (word Garmin)",
+  "INCY: 30 raw, 17 kept (word Incyte)",
   "SWKS: 30 raw, 3 kept (word Skyworks)",
-  "BTC-USD: 26 raw, 20 kept (word Bitcoin)",
-  "ETH-USD: 28 raw, 19 kept (word Ethereum)",
+  "BTC-USD: 30 raw, 21 kept (word Bitcoin)",
+  "ETH-USD: 29 raw, 19 kept (word Ethereum)",
   "SOL-USD: 30 raw, 20 kept (word Solana)",
   "LINK-USD: 30 raw, 9 kept (word Chainlink)",
   "AVAX-USD: 27 raw, 0 kept (word Avalanche)",
@@ -2167,22 +2112,22 @@
   "RENDER-USD: 4 raw, 2 kept (word Render)",
   "MET-USD: 4 raw, 0 kept (word Metronome)",
   "HYPE-USD: 0 raw, 0 kept (word None)",
-  "XRP-USD: 30 raw, 20 kept (word XRP)",
-  "NEAR-USD: 29 raw, 22 kept (word NEAR)",
+  "XRP-USD: 30 raw, 21 kept (word XRP)",
+  "NEAR-USD: 30 raw, 23 kept (word NEAR)",
   "SUI-USD: 10 raw, 0 kept (word None)",
   "TAO-USD: 2 raw, 0 kept (word None)",
   "ADA-USD: 30 raw, 2 kept (word Cardano)",
   "DOGE-USD: 30 raw, 11 kept (word Dogecoin)",
   "LTC-USD: 27 raw, 2 kept (word Litecoin)",
   "UNI-USD: 14 raw, 0 kept (word None)",
-  "XLM-USD: 30 raw, 10 kept (word Stellar)",
+  "XLM-USD: 30 raw, 11 kept (word Stellar)",
   "ONDO-USD: 28 raw, 7 kept (word Ondo)",
   "KMNO-USD: 1 raw, 0 kept (word Kamino)",
   "PYTH-USD: 9 raw, 0 kept (word Pyth)",
   "GRASS-USD: 0 raw, 0 kept (word None)",
   "ENA-USD: 25 raw, 8 kept (word Ethena)",
   "APT-USD: 1 raw, 0 kept (word None)",
-  "SEI-USD: 23 raw, 15 kept (word Sei)",
+  "SEI-USD: 23 raw, 14 kept (word Sei)",
   "MON-USD: 0 raw, 0 kept (word MoneyByte)"
  ]
 }
