@@ -1,15 +1,16 @@
 """
 The live portfolio rules, shared by trader.py and checked against the research backtest (test_trader.py).
 
-Portfolio (research/portfolio.md, research/active.md):
-  * 80% SPY, held. Rebalanced when it drifts more than 5% of the account from target.
+Portfolio (research/upgrade.md, research/portfolio.md, research/active.md):
+  * 64% SPY + 16% gold (GLD), held. Rebalanced when one drifts too far from target.
   * 20% crypto trend sleeve: 5 coins, each with a fixed slot of 4% of the account.
       - A coin is "on" while the average of four trend votes is above 0.5
-        (28-day momentum, price vs 20/50/100-day averages, breakout ensemble, Bitcoin vs its 50-day average).
+        (28-day momentum, price vs 20/50/100-day averages, breakout ensemble, Bitcoin vs its 100-day average).
       - Pyramid: buy 1/3 of the slot when it turns on, add 1/3 each time it closes 1 ATR above the last add
         (max 3/3). Sell everything when it turns off. No averaging down, no selling into strength:
         both tested worse.
-  * Whatever the crypto sleeve isn't using stays in cash.
+  * Money the crypto sleeve isn't using earns T-bill interest (SGOV), except enough cash for the next layer
+    of every coin, because SGOV can't be sold at night when a crypto trend turns on.
 
 Everything here is a pure function of completed daily closes, so the target for today can be rebuilt
 from history on every run. No state file is needed and re-running is harmless.
@@ -20,8 +21,9 @@ import numpy as np
 import pandas as pd
 
 COINS = ["BTC-USD", "ETH-USD", "SOL-USD", "LINK-USD", "AVAX-USD"]
-STOCK_SYMBOL = "SPY"
-STOCK_WEIGHT = 0.80
+CORE = {"SPY": 0.64, "GLD": 0.16}   # share of the account
+CASH_FUNDS = ["SGOV", "BIL"]        # T-bill funds; the first one the broker can trade is used
+BTC_SMA = 100
 CRYPTO_WEIGHT = 0.20
 LAYERS = 3
 MIN_BARS = 400                      # breakout ensemble looks back up to 360 days
@@ -56,7 +58,7 @@ def donchian_frac(c: pd.Series, lookbacks=(5, 10, 20, 30, 60, 90, 150, 250, 360)
     return pd.Series(np.mean(out, axis=0), index=c.index)
 
 
-def trend_votes(closes: pd.DataFrame, tsmom_n: int = 28, btc_sma: int = 50) -> tuple[pd.DataFrame, dict]:
+def trend_votes(closes: pd.DataFrame, tsmom_n: int = 28, btc_sma: int = BTC_SMA) -> tuple[pd.DataFrame, dict]:
     """Average of the four trend votes per coin (-1..1) and the individual votes for the latest bar."""
     btc = closes["BTC-USD"]
     btc_vote = np.sign(btc - sma(btc, btc_sma)).where(sma(btc, btc_sma).notna(), 0)
@@ -117,3 +119,9 @@ def crypto_targets(closes: pd.DataFrame) -> dict[str, dict]:
 def slot_value(equity: float) -> float:
     """Dollar size of one coin's full slot (all 3 layers)."""
     return equity * CRYPTO_WEIGHT / len(COINS)
+
+
+def cash_reserve(equity: float, targets: dict[str, dict]) -> float:
+    """Cash kept ready so the next layer of every coin can be bought at any hour."""
+    layer = slot_value(equity) / LAYERS
+    return layer * sum(1 for t in COINS if targets.get(t, {"layers": 0})["layers"] < LAYERS)

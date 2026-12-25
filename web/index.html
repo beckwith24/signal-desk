@@ -641,8 +641,8 @@ h3.sec { font: 700 12px/1.2 var(--f-display); text-transform: uppercase; letter-
         <p class="rule"><b>Buy</b> = 1 of 3 · <b>Strong Buy</b> = 2 or 3 · <b>Panic Buy</b> = the 2-day RSI is under 5, the
           stock is above its 200-day average, and the VIX is above its 3-month version (a market-wide scare).<br>
           <b>Sell</b> appears two ways. <b>Exit:</b> after a Strong Buy or Panic Buy, the first close above the 5-day
-          average (or 20 trading days, whichever comes first); this is the exit the backtests used, and the auto-trader
-          sells on the same rule. <b>Overbought:</b> no buy needed; the 2-day RSI is over 90 and the stock closed at the top
+          average (or 20 trading days, whichever comes first); this is the exit the backtests used. The auto-trader
+          doesn't trade these signals: it holds index funds, gold and coins in an uptrend. <b>Overbought:</b> no buy needed; the 2-day RSI is over 90 and the stock closed at the top
           of its day. Of 7 sell rules tested (research/sell.md) it was the only one still working after 2021, and only
           mildly (the next 5 days ran about 0.2% below normal), so read it as "trim or don't chase". Trend breaks such as
           falling under the 200-day average didn't predict lower returns; sitting them out halved the worst drop but cut

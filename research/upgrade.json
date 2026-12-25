@@ -1,0 +1,599 @@
+{
+ "end": "2026-12-24",
+ "cores": {
+  "Hold SPY (now)": {
+   "2007-2020": {
+    "cagr": 9.5,
+    "sharpe": 0.54,
+    "dd": -55.2,
+    "calmar": 0.17
+   },
+   "2021 on": {
+    "cagr": 13.7,
+    "sharpe": 0.84,
+    "dd": -24.5,
+    "calmar": 0.56
+   },
+   "all": {
+    "cagr": 10.8,
+    "sharpe": 0.62,
+    "dd": -55.2,
+    "calmar": 0.19
+   }
+  },
+  "SPY, T-bills when under 200-day (monthly check)": {
+   "2007-2020": {
+    "cagr": 9.0,
+    "sharpe": 0.74,
+    "dd": -20.9,
+    "calmar": 0.43
+   },
+   "2021 on": {
+    "cagr": 7.6,
+    "sharpe": 0.64,
+    "dd": -26.2,
+    "calmar": 0.29
+   },
+   "all": {
+    "cagr": 8.6,
+    "sharpe": 0.71,
+    "dd": -26.2,
+    "calmar": 0.33
+   }
+  },
+  "SPY sized by 3 trend votes (monthly)": {
+   "2007-2020": {
+    "cagr": 8.4,
+    "sharpe": 0.72,
+    "dd": -18.1,
+    "calmar": 0.47
+   },
+   "2021 on": {
+    "cagr": 9.4,
+    "sharpe": 0.81,
+    "dd": -20.8,
+    "calmar": 0.45
+   },
+   "all": {
+    "cagr": 8.7,
+    "sharpe": 0.74,
+    "dd": -20.8,
+    "calmar": 0.42
+   }
+  },
+  "Dual momentum: SPY / international / bonds": {
+   "2007-2020": {
+    "cagr": 6.8,
+    "sharpe": 0.48,
+    "dd": -33.7,
+    "calmar": 0.2
+   },
+   "2021 on": {
+    "cagr": 9.4,
+    "sharpe": 0.68,
+    "dd": -23.2,
+    "calmar": 0.4
+   },
+   "all": {
+    "cagr": 7.6,
+    "sharpe": 0.53,
+    "dd": -33.7,
+    "calmar": 0.22
+   }
+  },
+  "5-asset trend (Faber GTAA)": {
+   "2007-2020": {
+    "cagr": 3.6,
+    "sharpe": 0.47,
+    "dd": -17.3,
+    "calmar": 0.21
+   },
+   "2021 on": {
+    "cagr": 6.8,
+    "sharpe": 0.91,
+    "dd": -8.8,
+    "calmar": 0.77
+   },
+   "all": {
+    "cagr": 4.6,
+    "sharpe": 0.59,
+    "dd": -17.3,
+    "calmar": 0.27
+   }
+  },
+  "Stronger of SPY / QQQ (6-month)": {
+   "2007-2020": {
+    "cagr": 13.7,
+    "sharpe": 0.69,
+    "dd": -61.7,
+    "calmar": 0.22
+   },
+   "2021 on": {
+    "cagr": 12.0,
+    "sharpe": 0.68,
+    "dd": -27.9,
+    "calmar": 0.43
+   },
+   "all": {
+    "cagr": 13.2,
+    "sharpe": 0.69,
+    "dd": -61.7,
+    "calmar": 0.21
+   }
+  },
+  "Stronger of SPY / QQQ, T-bills under 200-day": {
+   "2007-2020": {
+    "cagr": 13.4,
+    "sharpe": 0.92,
+    "dd": -24.9,
+    "calmar": 0.54
+   },
+   "2021 on": {
+    "cagr": 6.0,
+    "sharpe": 0.44,
+    "dd": -29.5,
+    "calmar": 0.2
+   },
+   "all": {
+    "cagr": 11.1,
+    "sharpe": 0.77,
+    "dd": -29.5,
+    "calmar": 0.38
+   }
+  },
+  "50 / 50 SPY and QQQ": {
+   "2007-2020": {
+    "cagr": 13.0,
+    "sharpe": 0.69,
+    "dd": -53.7,
+    "calmar": 0.24
+   },
+   "2021 on": {
+    "cagr": 14.2,
+    "sharpe": 0.77,
+    "dd": -29.8,
+    "calmar": 0.48
+   },
+   "all": {
+    "cagr": 13.4,
+    "sharpe": 0.71,
+    "dd": -53.7,
+    "calmar": 0.25
+   }
+  },
+  "80% SPY + 20% gold": {
+   "2007-2020": {
+    "cagr": 9.7,
+    "sharpe": 0.63,
+    "dd": -43.9,
+    "calmar": 0.22
+   },
+   "2021 on": {
+    "cagr": 13.6,
+    "sharpe": 0.94,
+    "dd": -21.2,
+    "calmar": 0.64
+   },
+   "all": {
+    "cagr": 10.9,
+    "sharpe": 0.71,
+    "dd": -43.9,
+    "calmar": 0.25
+   }
+  },
+  "80% SPY + 20% gold while gold is above 200-day": {
+   "2007-2020": {
+    "cagr": 9.4,
+    "sharpe": 0.62,
+    "dd": -45.0,
+    "calmar": 0.21
+   },
+   "2021 on": {
+    "cagr": 13.2,
+    "sharpe": 0.95,
+    "dd": -20.6,
+    "calmar": 0.64
+   },
+   "all": {
+    "cagr": 10.5,
+    "sharpe": 0.7,
+    "dd": -45.0,
+    "calmar": 0.23
+   }
+  },
+  "SPY sized to 15% volatility (no borrowing)": {
+   "2007-2020": {
+    "cagr": 8.9,
+    "sharpe": 0.71,
+    "dd": -33.6,
+    "calmar": 0.27
+   },
+   "2021 on": {
+    "cagr": 11.6,
+    "sharpe": 0.87,
+    "dd": -19.2,
+    "calmar": 0.61
+   },
+   "all": {
+    "cagr": 9.7,
+    "sharpe": 0.76,
+    "dd": -33.6,
+    "calmar": 0.29
+   }
+  },
+  "1.5x SPY above 200-day, T-bills below (borrows)": {
+   "2007-2020": {
+    "cagr": 12.3,
+    "sharpe": 0.7,
+    "dd": -30.2,
+    "calmar": 0.41
+   },
+   "2021 on": {
+    "cagr": 8.8,
+    "sharpe": 0.54,
+    "dd": -38.0,
+    "calmar": 0.23
+   },
+   "all": {
+    "cagr": 11.3,
+    "sharpe": 0.65,
+    "dd": -38.0,
+    "calmar": 0.3
+   }
+  }
+ },
+ "sleeves": {
+  "Now: 5 coins, pyramid": {
+   "2016-2020": {
+    "cagr": 139.2,
+    "sharpe": 1.95,
+    "dd": -37.9,
+    "calmar": 3.67
+   },
+   "2021 on": {
+    "cagr": 38.6,
+    "sharpe": 1.08,
+    "dd": -41.8,
+    "calmar": 0.92
+   }
+  },
+  "+ spare cash in T-bills": {
+   "2016-2020": {
+    "cagr": 140.8,
+    "sharpe": 1.96,
+    "dd": -37.5,
+    "calmar": 3.75
+   },
+   "2021 on": {
+    "cagr": 41.8,
+    "sharpe": 1.15,
+    "dd": -39.4,
+    "calmar": 1.06
+   }
+  },
+  "+ Bitcoin weekly gate (40-week average)": {
+   "2016-2020": {
+    "cagr": 127.5,
+    "sharpe": 1.9,
+    "dd": -37.5,
+    "calmar": 3.4
+   },
+   "2021 on": {
+    "cagr": 50.2,
+    "sharpe": 1.38,
+    "dd": -27.9,
+    "calmar": 1.8
+   }
+  },
+  "BTC + ETH only": {
+   "2016-2020": {
+    "cagr": 123.8,
+    "sharpe": 1.87,
+    "dd": -41.5,
+    "calmar": 2.98
+   },
+   "2021 on": {
+    "cagr": 24.5,
+    "sharpe": 0.82,
+    "dd": -48.0,
+    "calmar": 0.51
+   }
+  },
+  "All 20 coins Alpaca has listed": {
+   "2016-2020": {
+    "cagr": 103.0,
+    "sharpe": 1.71,
+    "dd": -40.3,
+    "calmar": 2.56
+   },
+   "2021 on": {
+    "cagr": 52.5,
+    "sharpe": 1.28,
+    "dd": -40.3,
+    "calmar": 1.3
+   }
+  },
+  "Bitcoin vote on 100-day instead of 50": {
+   "2016-2020": {
+    "cagr": 156.1,
+    "sharpe": 2.09,
+    "dd": -37.0,
+    "calmar": 4.22
+   },
+   "2021 on": {
+    "cagr": 48.6,
+    "sharpe": 1.28,
+    "dd": -28.5,
+    "calmar": 1.71
+   }
+  },
+  "Hold the 5 coins": {
+   "2016-2020": {
+    "cagr": 186.4,
+    "sharpe": 1.68,
+    "dd": -84.6,
+    "calmar": 2.2
+   },
+   "2021 on": {
+    "cagr": 34.5,
+    "sharpe": 0.77,
+    "dd": -84.8,
+    "calmar": 0.41
+   }
+  }
+ },
+ "panic": {
+  "SPY": {
+   "train": [
+    23,
+    0.13,
+    65
+   ],
+   "test": [
+    4,
+    2.12,
+    100
+   ]
+  },
+  "QQQ": {
+   "train": [
+    23,
+    0.9,
+    78
+   ],
+   "test": [
+    1,
+    1.44,
+    100
+   ]
+  }
+ },
+ "portfolio": {
+  "Hold SPY only": {
+   "2016-2020": {
+    "cagr": 15.1,
+    "sharpe": 0.84,
+    "dd": -33.7,
+    "calmar": 0.45
+   },
+   "2021 on": {
+    "cagr": 13.6,
+    "sharpe": 0.84,
+    "dd": -24.5,
+    "calmar": 0.56
+   },
+   "since_switch": -3.0
+  },
+  "Bot now: 80% SPY / 20% crypto trend": {
+   "2016-2020": {
+    "cagr": 37.7,
+    "sharpe": 1.75,
+    "dd": -29.9,
+    "calmar": 1.26
+   },
+   "2021 on": {
+    "cagr": 19.7,
+    "sharpe": 1.17,
+    "dd": -23.1,
+    "calmar": 0.85
+   },
+   "since_switch": -2.4
+  },
+  "A. + spare cash in T-bills": {
+   "2016-2020": {
+    "cagr": 37.9,
+    "sharpe": 1.76,
+    "dd": -29.9,
+    "calmar": 1.27
+   },
+   "2021 on": {
+    "cagr": 20.3,
+    "sharpe": 1.2,
+    "dd": -23.0,
+    "calmar": 0.88
+   },
+   "since_switch": -2.3
+  },
+  "B. A + spare cash buys QQQ panic dips": {
+   "2016-2020": {
+    "cagr": 38.2,
+    "sharpe": 1.76,
+    "dd": -29.8,
+    "calmar": 1.28
+   },
+   "2021 on": {
+    "cagr": 20.3,
+    "sharpe": 1.2,
+    "dd": -23.0,
+    "calmar": 0.88
+   },
+   "since_switch": -2.3
+  },
+  "C. Spare crypto cash sits in SPY": {
+   "2016-2020": {
+    "cagr": 39.1,
+    "sharpe": 1.62,
+    "dd": -34.4,
+    "calmar": 1.14
+   },
+   "2021 on": {
+    "cagr": 21.0,
+    "sharpe": 1.1,
+    "dd": -27.2,
+    "calmar": 0.77
+   },
+   "since_switch": -3.0
+  },
+  "D. A + Bitcoin weekly gate": {
+   "2016-2020": {
+    "cagr": 36.1,
+    "sharpe": 1.72,
+    "dd": -29.8,
+    "calmar": 1.21
+   },
+   "2021 on": {
+    "cagr": 21.4,
+    "sharpe": 1.29,
+    "dd": -19.8,
+    "calmar": 1.08
+   },
+   "since_switch": -2.3
+  },
+  "E. A + all Alpaca coins": {
+   "2016-2020": {
+    "cagr": 32.4,
+    "sharpe": 1.53,
+    "dd": -31.1,
+    "calmar": 1.04
+   },
+   "2021 on": {
+    "cagr": 22.6,
+    "sharpe": 1.28,
+    "dd": -22.5,
+    "calmar": 1.0
+   },
+   "since_switch": -2.3
+  },
+  "F. A at 70 / 30": {
+   "2016-2020": {
+    "cagr": 49.8,
+    "sharpe": 1.95,
+    "dd": -28.0,
+    "calmar": 1.78
+   },
+   "2021 on": {
+    "cagr": 23.4,
+    "sharpe": 1.27,
+    "dd": -24.9,
+    "calmar": 0.94
+   },
+   "since_switch": -1.9
+  },
+  "G. A + SPY 200-day guard": {
+   "2016-2020": {
+    "cagr": 32.8,
+    "sharpe": 1.87,
+    "dd": -18.7,
+    "calmar": 1.75
+   },
+   "2021 on": {
+    "cagr": 15.1,
+    "sharpe": 1.09,
+    "dd": -26.0,
+    "calmar": 0.58
+   },
+   "since_switch": -2.3
+  },
+  "H. A + SPY sized by trend votes": {
+   "2016-2020": {
+    "cagr": 31.7,
+    "sharpe": 1.81,
+    "dd": -16.9,
+    "calmar": 1.87
+   },
+   "2021 on": {
+    "cagr": 16.6,
+    "sharpe": 1.22,
+    "dd": -21.8,
+    "calmar": 0.76
+   },
+   "since_switch": -1.7
+  },
+  "I. A + a fifth of the core in gold": {
+   "2016-2020": {
+    "cagr": 37.7,
+    "sharpe": 1.94,
+    "dd": -25.4,
+    "calmar": 1.48
+   },
+   "2021 on": {
+    "cagr": 20.2,
+    "sharpe": 1.3,
+    "dd": -20.9,
+    "calmar": 0.97
+   },
+   "since_switch": -3.3
+  },
+  "J. A + core in stronger of SPY / QQQ": {
+   "2016-2020": {
+    "cagr": 44.4,
+    "sharpe": 1.85,
+    "dd": -25.4,
+    "calmar": 1.75
+   },
+   "2021 on": {
+    "cagr": 18.9,
+    "sharpe": 1.03,
+    "dd": -26.1,
+    "calmar": 0.72
+   },
+   "since_switch": -4.4
+  },
+  "K. J + 200-day guard": {
+   "2016-2020": {
+    "cagr": 37.5,
+    "sharpe": 1.89,
+    "dd": -18.9,
+    "calmar": 1.99
+   },
+   "2021 on": {
+    "cagr": 13.7,
+    "sharpe": 0.89,
+    "dd": -29.1,
+    "calmar": 0.47
+   },
+   "since_switch": -4.4
+  },
+  "L. A + dual-momentum core": {
+   "2016-2020": {
+    "cagr": 30.6,
+    "sharpe": 1.54,
+    "dd": -29.9,
+    "calmar": 1.03
+   },
+   "2021 on": {
+    "cagr": 16.6,
+    "sharpe": 1.1,
+    "dd": -23.6,
+    "calmar": 0.7
+   },
+   "since_switch": -3.2
+  },
+  "M. A + 1.5x SPY above 200-day (borrows)": {
+   "2016-2020": {
+    "cagr": 36.3,
+    "sharpe": 1.69,
+    "dd": -25.6,
+    "calmar": 1.42
+   },
+   "2021 on": {
+    "cagr": 16.2,
+    "sharpe": 0.92,
+    "dd": -35.6,
+    "calmar": 0.45
+   },
+   "since_switch": -4.1
+  }
+ },
+ "crypto_since_switch": 0.0
+}
