@@ -1,5 +1,5 @@
 """Daily adjusted closes for the bot-upgrade test (ETFs, volatility, T-bill yield, Alpaca's coins).
-Run by .github/workflows/upgrade_data.yml; the file is a build artifact, not committed."""
+Run by .github/workflows/upgrade.yml before upgrade_research.py; the price file itself isn't committed."""
 import time
 import pandas as pd
 import yfinance as yf
@@ -23,4 +23,3 @@ for name, t in [(e, e) for e in ETFS] + list(COINS.items()):
         time.sleep(4 * (k + 1))
     print(name, len(out.get(name, [])), out[name].index[0].date() if name in out else None, out[name].index[-1].date() if name in out else None)
 pd.DataFrame(out).sort_index().loc["2000":].to_csv("upgrade_prices.csv.gz")
-# saved to the scratch branch upgrade-data

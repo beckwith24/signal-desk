@@ -1,22 +1,25 @@
-# Auto-trading through Alpaca (paper account): 80% SPY + 20% crypto trend sleeve with pyramid entries.
-# trader.py rebuilds its targets from completed daily bars and only trades the difference from what the
-# account holds, so extra runs are harmless. Crypto is handled on every run; SPY only in the first ~2 hours
-# after 9:30 ET. The tests run first: if any fails, nothing is traded.
+# Auto-trading through Alpaca (paper account): SPY + gold core, crypto trend sleeve, T-bills for spare cash.
+# trader.py rebuilds its targets from completed daily bars and only trades the difference from what the account
+# holds, so extra runs are harmless. That matters: GitHub starts scheduled jobs late and skips many of them (from
+# mid-November the 9:50 am runs were starting mid-afternoon), so this asks for a run every hour, and also runs after
+# each signal scan. The tests run first: if any fails, nothing is traded.
 # Secrets: ALPACA_KEY_ID, ALPACA_SECRET_KEY (paper keys), TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
 # Off switch: Telegram /settings -> "Auto-trading" button.
 name: Auto-trade
 
 on:
   schedule:
-    - cron: "35 0 * * *"        # every day, 35 min after the daily crypto candle closes (00:00 UTC)
-    - cron: "50 13 * * 1-5"     # 9:50 ET in summer time
-    - cron: "50 14 * * 1-5"     # 9:50 ET in winter time (and a retry in summer)
+    - cron: "42 * * * *"        # crypto any time; funds only while the US market is open
+    - cron: "20 22 * * 5"       # Friday evening: weekly report to Telegram
+  workflow_run:
+    workflows: ["Signal scan"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       mode:
-        description: "check = test the connection, dry-run = show what it would trade, trade = normal"
+        description: "check = test the connection, dry-run = show what it would trade, trade = normal, report = weekly report"
         type: choice
-        options: [check, dry-run, trade]
+        options: [check, dry-run, trade, report]
         default: check
 
 permissions:
@@ -46,10 +49,11 @@ jobs:
           ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          MODE: ${{ inputs.mode }}
+          MODE: ${{ inputs.mode || (github.event.schedule == '20 22 * * 5' && 'report') || 'trade' }}
         run: |
           case "$MODE" in
             check) python trader.py --check ;;
             dry-run) python trader.py --dry-run ;;
-            *) python trader.py ;;
+            report) python trader.py --report ;;
+            trade) python trader.py ;;
           esac

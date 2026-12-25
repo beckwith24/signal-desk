@@ -301,21 +301,27 @@ So the IA view is for reading the chart the way you're used to. Alerts still com
 
 | Part | Rule | Why |
 |---|---|---|
-| **80% SPY** | Held. Rebalanced when it drifts more than 5% of the account from target. | Holding beat every stock-timing rule tested (`research/portfolio.md`, `research/weekly.md`). |
-| **20% crypto** | BTC, ETH, SOL, LINK, AVAX, 4% slot each. Buy 1/3 when the crypto trend rule (3 of 4 votes) turns on, add 1/3 each time it closes 1 ATR above the last add, sell all when it turns off. Unused slots stay in cash. | Trend rule: worst drop about half of holding's. Pyramid entries were the only layering that helped in both periods (`research/active.md`). |
+| **64% SPY** | Held. Rebalanced when it drifts more than 5% of the account from target. | Holding beat every stock-timing rule on return since 2021 (`research/upgrade.md`). |
+| **16% gold (GLD)** | Held. Rebalanced when it drifts more than a fifth from target. | Same return as an all-SPY core with smaller drops, before and after 2021, and with gold's 2024-26 run left out. |
+| **20% crypto** | BTC, ETH, SOL, LINK, AVAX, 4% slot each. Buy 1/3 when the crypto trend rule (3 of 4 votes, one of them Bitcoin above its 100-day average) turns on, add 1/3 each time it closes 1 ATR above the last add, sell all when it turns off. | Trend rule: worst drop about half of holding's. The 100-day Bitcoin vote beat the old 50-day in both periods, and so did its neighbours (75 to 200). |
+| **Spare crypto cash** | T-bill fund (SGOV), minus enough cash for the next layer of every coin. | About 4% a year on money that was earning nothing. |
 
-Backtest 2021 → Oct 2026 (next-day fills, costs in): about 24%/yr, Sharpe 1.38, worst drop −23%, vs SPY alone
-15%/yr, 0.93, −24.5%. Before 2021: Sharpe 1.61 vs 0.74. Expect live results to be lower than any backtest.
+The live code replayed day by day from 2021 to Dec 2026 (next-day fills, costs in): 18.3%/yr, Sharpe 1.29, worst drop
+-18%, against 17.5%/yr, 1.11 and -23% for the old bot and 13.7%/yr, 0.84 and -24.5% for SPY. Expect live results to be
+lower than any backtest, and crypto to do less than it did in those years.
 
-Tested and **not** used: day trading (hourly rules lose after 3 bp costs; most stock gains come overnight),
+Tested and **not** used: borrowing (1.5x SPY), moving the core to cash or bonds on trend signals, switching between SPY and
+QQQ, buying panic dips with spare cash (too rare to matter), day trading (hourly rules lose after 3 bp costs; most stock gains come overnight),
 averaging down, selling into strength, pair switching and long/short pairs (none beat simply holding both),
 and the old dip-buying rule (good trades, but the money sat in cash ~85% of the time).
 
-How it runs: every day at 00:35 UTC (crypto) and at 9:50 ET on weekdays (crypto + SPY). Each run rebuilds the
-targets from completed daily bars, compares them with the account, and trades only the difference, so extra
-runs never double up. Sells first; buys use cash only (never margin); no new buys after a 3% down day; symbols
-with an open order are skipped. Positions left by the old dip strategy are closed with its old exit rule.
-`test_trader.py` runs before every trade and stops the run if the live rules stop matching the backtest.
+How it runs: hourly, and after every signal scan. GitHub starts scheduled jobs late and skips many, so funds can trade
+any time the US market is open rather than in a narrow morning window. Each run rebuilds the targets from completed
+daily bars, compares them with the account, and trades only the difference, so extra runs never double up. Sells first;
+buys use cash only (never margin); no new buys after a 3% down day; symbols with an open order are skipped. Short gaps in
+the price feed are bridged, and a coin with no fresh data is left alone. Stocks you buy yourself are left alone.
+`test_trader.py` runs before every trade and stops the run if the live rules stop matching the backtest. A report
+against SPY goes to Telegram every Friday evening.
 
 Manual runs: **Actions → Auto-trade → Run workflow**, mode `dry-run` to see the plan in Telegram without trading.
 

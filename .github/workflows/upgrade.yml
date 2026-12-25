@@ -1,0 +1,41 @@
+# Bot upgrade test: T-bills, gold, trend filters, leverage and crypto variants for the auto-trader, tested walk-forward,
+# then the live trading code replayed day by day. Actions tab -> "Bot upgrade test" -> Run workflow (~3 min).
+# Results in research/upgrade.md.
+name: Bot upgrade test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: research
+  cancel-in-progress: false
+
+jobs:
+  upgrade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Test
+        run: python fetch_upgrade_data.py && python upgrade_research.py upgrade_prices.csv.gz
+
+      - name: Save results
+        run: |
+          git config user.name "signal-desk-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/upgrade*
+          git commit -m "Bot upgrade test results" || exit 0
+          git checkout -- .
+          ok=0; for i in 1 2 3; do git pull --rebase && git push && ok=1 && break; sleep 5; done; [ "$ok" = 1 ]
