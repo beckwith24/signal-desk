@@ -1,0 +1,19 @@
+name: Upgrade test data
+on:
+  push:
+    branches: [bot-upgrade]
+    paths: [fetch_upgrade_data.py]
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python fetch_upgrade_data.py
+      - uses: actions/upload-artifact@v4
+        with: {name: prices, path: upgrade_prices.csv.gz, retention-days: 5}
