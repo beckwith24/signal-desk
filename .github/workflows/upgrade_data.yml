@@ -4,7 +4,7 @@ on:
     branches: [bot-upgrade]
     paths: [fetch_upgrade_data.py]
 permissions:
-  contents: read
+  contents: write
 jobs:
   fetch:
     runs-on: ubuntu-latest
@@ -15,5 +15,8 @@ jobs:
         with: {python-version: "3.12", cache: pip}
       - run: pip install -r requirements.txt
       - run: python fetch_upgrade_data.py
-      - uses: actions/upload-artifact@v4
-        with: {name: prices, path: upgrade_prices.csv.gz, retention-days: 5}
+      - run: |
+          git config user.name "signal-desk-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan upgrade-data && git rm -rfq --cached . && git add -f upgrade_prices.csv.gz
+          git commit -qm "Upgrade test prices" && git push -f origin upgrade-data

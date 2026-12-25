@@ -23,3 +23,4 @@ for name, t in [(e, e) for e in ETFS] + list(COINS.items()):
         time.sleep(4 * (k + 1))
     print(name, len(out.get(name, [])), out[name].index[0].date() if name in out else None, out[name].index[-1].date() if name in out else None)
 pd.DataFrame(out).sort_index().loc["2000":].to_csv("upgrade_prices.csv.gz")
+# saved to the scratch branch upgrade-data
